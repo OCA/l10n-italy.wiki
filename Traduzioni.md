@@ -4,6 +4,12 @@ Questa pagina contiene le indicazioni necessarie per garantire una traduzione di
 
 Se vuoi partecipare al lavoro di traduzione ti raccomandiamo di leggere attentamente tutti i punti presenti in questa pagina.
 
+## Come partecipare
+
+Se vuoi partecipare alla traduzione dei moduli Odoo e OCA, per prima cosa iscriviti alla mailing list _Italy_ che trovi [qui](https://odoo-community.org/groups).
+
+Dopo esserti iscritto alla alla mailing list, fatti conoscere e chiedi pure informazioni, troverai qualcuno che ti potrà dare una mano nell'applicare le corrette regole adottate. 
+
 ## Regole preliminari e prerequisiti 
 
 È importante che la qualità delle traduzioni sia alta.
