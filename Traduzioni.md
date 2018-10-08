@@ -55,7 +55,7 @@ I prerequisiti di base necessari per poter procedere con la traduzioni sono:
 
 **Glossari OCA**
 
-I glossari OCA sono divisi per repository (aree tematiche affini). Per accedere ai singoli glossari è necessario accedere a weblate, selezionare il repository della versione desiderata e fare clic sulla scheda glossari.
+I glossari OCA sono divisi per repository (aree tematiche affini). Per accedere ai singoli glossari è necessario accedere a [Weblate](https://translation.odoo-community.org/), selezionare il repository della versione desiderata e fare clic sulla scheda glossari.
 
 È anche possibile accedere direttamente al glossario desiderato creando l'url a partire dal nome repository e dalla versione di Odoo secondo questo schema.
 
