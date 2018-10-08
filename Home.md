@@ -2,7 +2,7 @@
 
 ## Introduzione
 
-Questa pagina contiene le indicazioni necessarie per garantire una traduzione di qualità dei moduli Odoo/OCA.
+Questa pagina contiene le indicazioni necessarie per garantire una traduzione di qualità dei moduli Odoo e OCA.
 
 Se vuoi partecipare al lavoro di traduzione ti raccomandiamo di leggere attentamente tutti i punti presenti in questa pagina.
 
@@ -15,7 +15,10 @@ I prerequisiti di base necessari per poter procedere con la traduzioni sono:
 - Buona conoscenza dell'inglese
 - Buona conoscenza dell'italiano
 - Buona conoscenza della materia
-- Buona conoscenza del motedo di lavoro adottato e delle linee guida (vedi sotto)
+- Buona conoscenza del metodo di lavoro adottato, delle [linee guida](https://github.com/OCA/l10n-italy/wiki/Home/#linee-guida) e dei [glossari](https://github.com/OCA/l10n-italy/wiki/Home/#glossari)
+- Buona conoscenza degli [strumenti per la traduzione](https://github.com/OCA/l10n-italy/wiki/Home/#strumenti-per-la-traduzione) adottati
+
+***
 
 ## Linee guida
 
@@ -38,6 +41,41 @@ I prerequisiti di base necessari per poter procedere con la traduzioni sono:
 
 `Il Translation Project (o TP) vuole essere un punto di incontro per sostenitori, volenterosi traduttori e utenti del software libero; la sua ragione d'essere risiede nella volontà che sempre più programmi ed interi sistemi, come Linux o GNU, diventino gradualmente capaci di parlare più lingue.`
 
+***
+
+## Glossari
+
+### Glossari di base
+* Un glossario dei termini più comuni: http://www.linux.it/tp/glossario.html
+
+* Un glossario dei termini tipografici: http://tp.linux.it/glossario-tipografia.html
+
+### Glossari Odoo
+
+[Glossario generale Odoo](https://www.transifex.com/odoo/odoo-12/glossary/it/)
+
+Glossari OCA divisi per repository (aree tematiche)
+
+Per accedere ai singoli glossari creare l'url partendo dal nome repository e dalla versione di Odoo.
+
+`https://translation.odoo-community.org/projects/<nome-repository>-<versione-odoo>-0/#glossaries`
+
+Esempio:
+
+`<nome-repository> = account-financial-reporting`
+
+`<versione-odoo> = 11`
+
+L'URL di riferimento diventa:
+
+`https://translation.odoo-community.org/projects/account-financial-reporting-11-0/#glossaries`
+
+### Ulteriori glossari
+
+* Altro glossario utile: http://wiki.ubuntu-it.org/GruppoTraduzione/Strumenti/Glossario
+
+
+***
 
 ## Strumenti per la traduzione
 
@@ -48,6 +86,3 @@ I prerequisiti di base necessari per poter procedere con la traduzioni sono:
 ### Weblate
 
 [Weblate](https://translation.odoo-community.org/) è lo strumento web scelto da OCA (Odoo Community Association) per permettere a tutti di contribuire alla traduzione dei moduli fatti da OCA per Odoo, registrandosi e traducendo direttamente via Internet.
-
-
-[Glossario](https://www.transifex.com/odoo/odoo-12/glossary/it/)
