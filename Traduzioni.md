@@ -1,5 +1,3 @@
-# Traduzioni
-
 ## Introduzione
 
 Questa pagina contiene le indicazioni necessarie per garantire una traduzione di qualità dei moduli Odoo e OCA.
@@ -47,16 +45,19 @@ I prerequisiti di base necessari per poter procedere con la traduzioni sono:
 
 ### Glossari di base
 * Un glossario dei termini più comuni: http://www.linux.it/tp/glossario.html
-
 * Un glossario dei termini tipografici: http://tp.linux.it/glossario-tipografia.html
 
 ### Glossari Odoo
 
-[Glossario generale Odoo](https://www.transifex.com/odoo/odoo-12/glossary/it/)
+**Glossario generale Odoo**
 
-Glossari OCA divisi per repository (aree tematiche)
+[Qui](https://www.transifex.com/odoo/odoo-12/glossary/it/) si trova il glossario generale di Odoo in Transifex.
 
-Per accedere ai singoli glossari creare l'url partendo dal nome repository e dalla versione di Odoo.
+**Glossari OCA**
+
+I glossari OCA sono divisi per repository (aree tematiche affini). Per accedere ai singoli glossari è necessario accedere a weblate, selezionare il repository della versione desiderata e fare clic sulla scheda glossari.
+
+È anche possibile accedere direttamente al glossario desiderato creando l'url a partire dal nome repository e dalla versione di Odoo secondo questo schema.
 
 `https://translation.odoo-community.org/projects/<nome-repository>-<versione-odoo>-0/#glossaries`
 
@@ -66,9 +67,9 @@ Esempio:
 
 `<versione-odoo> = 11`
 
-L'URL di riferimento diventa:
+In questo caso l'URL di riferimento diventa:
 
-`https://translation.odoo-community.org/projects/account-financial-reporting-11-0/#glossaries`
+https://translation.odoo-community.org/projects/account-financial-reporting-11-0/#glossaries
 
 ### Ulteriori glossari
 
