@@ -4,11 +4,11 @@
 
       Fattura
 
-È riferita a una fattura clienti
+Termine riferito a una fattura clienti
 
 - **Bill**
 
       Fattura
 
-È riferita a una fattura fornitori
+Termine riferito a una fattura fornitori
 
