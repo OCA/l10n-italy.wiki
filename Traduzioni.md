@@ -55,11 +55,15 @@ Il Translation Project (o TP) vuole essere un punto di incontro per sostenitori,
 
 ### Glossari Odoo
 
+**Glossario minimale moduli Odoo**
+
+[Glossario minimale](https://github.com/OCA/l10n-italy/wiki/Glossari) Odoo suddiviso per moduli
+
 **Glossario generale Odoo**
 
 [Qui](https://www.transifex.com/odoo/odoo-12/glossary/it/) si trova il glossario generale di Odoo in Transifex.
 
-**Glossari OCA**
+**Glossario OCA**
 
 I glossari OCA sono divisi per repository (aree tematiche affini). Per accedere ai singoli glossari è necessario accedere a [Weblate](https://translation.odoo-community.org/), selezionare il repository della versione desiderata e fare clic sulla scheda glossari.
 
