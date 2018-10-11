@@ -1,10 +1,14 @@
 ## Modulo _account_
 
-**Invoice**
-    Fattura
+- **Invoice**
+
+      Fattura
+
 È riferita a una fattura  clienti
 
-**Bill**
-    Fattura
+- **Bill**
+
+      Fattura
+
 È riferita a una fattura fornitori
 
