@@ -57,7 +57,7 @@ Il Translation Project (o TP) vuole essere un punto di incontro per sostenitori,
 
 **Glossario minimale moduli Odoo**
 
-[Glossario minimale](https://github.com/OCA/l10n-italy/wiki/Glossari) Odoo suddiviso per moduli
+[Glossario minimale](https://github.com/OCA/l10n-italy/wiki/Glossari) Odoo suddiviso per moduli.
 
 **Glossario generale Odoo**
 
