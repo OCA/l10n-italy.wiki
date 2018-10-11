@@ -4,7 +4,7 @@
 
       Fattura
 
-È riferita a una fattura  clienti
+È riferita a una fattura clienti
 
 - **Bill**
 
