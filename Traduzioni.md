@@ -46,10 +46,11 @@ I prerequisiti di base necessari per poter procedere con la traduzioni sono:
 
 * Il [sito](http://www.linux.it/tp/) del Free Translation Project italiano
 
-      Il Translation Project (o TP) vuole essere un punto di incontro per sostenitori,
-      volenterosi traduttori e utenti del software libero; la sua ragione d'essere
-      risiede nella volontà che sempre più programmi ed interi sistemi come Linux o
-      GNU, diventino gradualmente capaci di parlare più lingue.
+      Il Translation Project (o TP) vuole essere un punto di incontro per
+      sostenitori, volenterosi traduttori e utenti del software libero; la sua
+      ragione d'essere risiede nella volontà che sempre più programmi ed interi
+      sistemi come Linux o GNU, diventino gradualmente capaci di parlare più
+      lingue.
 
 ***
 
