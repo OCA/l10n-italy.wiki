@@ -24,9 +24,13 @@
 
       registrare
 
-- **post entries, to**
+- **post entry, to**
 
-      generare registrazioni
+      generare registrazione
+
+- **post move, to**
+
+      registrare movimento
 
 - **journal**
 
