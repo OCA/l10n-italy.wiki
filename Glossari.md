@@ -21,8 +21,10 @@
     Preferibile il primo se lo spazio di visualizzazione è limitato. La traduzione deve essere uniforme all'interno di tutto il modulo una volta scelta.
 
 - **post, to**
+
       registrare
 
 - **post entries, to**
+
       generare registrazioni
     
