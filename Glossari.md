@@ -1,21 +1,28 @@
 ## Modulo _account_
 
-- **Invoice**
+- **invoice**
 
-      Fattura
+      fattura
 
     Termine riferito a una fattura clienti.  
     Viene usato CLI per identificare univocamente il numero fattura, es. CLI/2018/0001
 
-- **Bill**
+- **bill**
 
-      Fattura
+      fattura
 
     Termine riferito a una fattura fornitori.  
     Viene usato FOR per identificare univocamente il numero fattura, es. FOR/2018/0001
 
-- **Bank statement**
+- **bank statement**
 
-      Rendiconto bancario, estratto conto bancario
+      rendiconto bancario, estratto conto bancario
 
     Preferibile il primo se lo spazio di visualizzazione è limitato. La traduzione deve essere uniforme all'interno di tutto il modulo una volta scelta.
+
+- **post, to**
+      registrare
+
+- **post entries, to**
+      generare registrazioni
+    
