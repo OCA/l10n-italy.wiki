@@ -27,25 +27,29 @@ I prerequisiti di base necessari per poter procedere con la traduzioni sono:
 
 * [Regole](http://www.linux.it/tp/buona_traduzione.html) e [linee guida](https://digilander.libero.it/elleuca/linee-guida/linee-guida.xhtml) per una buona traduzione
 
-      Raccolta di regole e linee guida per la traduzione di programmi e documenti tecnici,
-      particolarmente utili per chiarire lo stile consigliato per le traduzioni.
+      Raccolta di regole e linee guida per la traduzione di programmi e documenti
+      tecnici, particolarmente utili per chiarire lo stile consigliato per le
+      traduzioni.
 
 
 * [Formato](http://www.linux.it/tp/data_ora_valuta.html) della data e dell'ora.
 
-      Alcune linee guida di riferimento riguardo all'uso comune nel rappresentare la data e l'ora.
+      Alcune linee guida di riferimento riguardo all'uso comune nel rappresentare
+      la data e l'ora.
 
 
 * [Traduzioni utili](http://tp.linux.it/traduzioni_utili.html) per non sbagliare.
 
-      Alcune traduzioni di termini e messaggi utili per non incappare in trappole linguistiche (es. false friends).
+      Alcune traduzioni di termini e messaggi utili per non incappare in trappole
+      linguistiche (es. false friends).
 
 
 * Il [sito](http://www.linux.it/tp/) del Free Translation Project italiano
 
-      Il Translation Project (o TP) vuole essere un punto di incontro per sostenitori, volenterosi traduttori e utenti
-      del software libero; la sua ragione d'essere risiede nella volontà che sempre più programmi ed interi sistemi
-      come Linux o GNU, diventino gradualmente capaci di parlare più lingue.
+      Il Translation Project (o TP) vuole essere un punto di incontro per sostenitori,
+      volenterosi traduttori e utenti del software libero; la sua ragione d'essere
+      risiede nella volontà che sempre più programmi ed interi sistemi come Linux o GNU,
+      diventino gradualmente capaci di parlare più lingue.
 
 ***
 
