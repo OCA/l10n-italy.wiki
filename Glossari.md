@@ -18,7 +18,7 @@
 
       rendiconto bancario, estratto conto bancario
 
-    Preferibile il primo se lo spazio di visualizzazione è limitato. La traduzione deve essere uniforme all'interno di tutto il modulo una volta scelta.
+    Preferibile la prima se lo spazio di visualizzazione è limitato. Una volta scelta, la traduzione deve essere uniforme all'interno di tutto il modulo.
 
 - **post, to**
 
@@ -27,4 +27,31 @@
 - **post entries, to**
 
       generare registrazioni
-    
+
+- **journal**
+
+      Registro
+
+- **accounting journal**
+
+      registro contabile
+
+- **journal entry**
+
+      registrazione contabile
+
+- **journal item**
+
+      movimento contabile
+
+- **sales journal**
+
+      registro vendite
+
+- **cash journal**
+
+      registro cassa
+
+- **invoice journal**
+
+      registro fatture
