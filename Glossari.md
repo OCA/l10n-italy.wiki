@@ -34,15 +34,16 @@
 
 - **journal**
 
-      Registro
+      registro, registro contabile
+      libro giornale
 
 - **accounting journal**
 
-      registro contabile
+      registro contabile, libro contabile
 
 - **journal entry**
 
-      registrazione contabile
+      registrazione contabile, scrittura contabile
 
 - **journal item**
 
