@@ -60,3 +60,9 @@
 - **invoice journal**
 
       registro fatture
+
+- **line**
+
+      riga
+
+    Es. _invoice line_ è _riga fattura_.
