@@ -32,14 +32,10 @@
 
       registrare movimento
 
-- **journal**
-
-      registro, registro contabile
-      libro giornale
-
-- **accounting journal**
+- **(accounting) journal**
 
       registro contabile, libro contabile
+      libro giornale
 
 - **journal entry**
 
