@@ -1,4 +1,6 @@
-Questa pagina tiene traccia di alcuni problemi riscontrati nelle stringhe sorgente di Odoo e di come sono stati risolti.
+Questa pagina serve a tenere traccia di alcune problematiche riscontrate nelle stringhe sorgente di Odoo.   
+
+Viene prima mostrato il problema e poi viene spiegato come è stato risolto.
 
 ## Modulo _account_
 
