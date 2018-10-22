@@ -1,3 +1,5 @@
+Questa pagina tiene traccia di alcuni problemi riscontrati nelle stringhe sorgente di Odoo e di come sono stati risolti.
+
 ## Modulo _account_
 
 ### Versione 11.0
