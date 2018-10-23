@@ -17,7 +17,7 @@ Nella versione 11.0 Odoo ha "nascosto" le funzionalità di base della contabilit
 
 ![Odoo v.11.0](https://ibin.co/4Jze2yiAzvew.png)
 
-Questo comporta che quando viene attivata la contabilità, dentro quel menù vengono inserita tutta la parte contabile e la voce di menù risulta quindi errata.   
+Quando viene attivata la contabilità attraverso l'apposita casella di spunta, le relative operazioni contabili (es. registrazioni, movimenti ecc.) vengono inserite in quel menù, ora chiamato *Fatturazione*
 
 ***
 
@@ -32,7 +32,7 @@ https://www.transifex.com/odoo/odoo-11/translate/#it/account/119288010?q=text%3A
 
 #### Problema
 
-In entrambe le versioni è presente una sottovoce del menù *Contabilità* chiamata erroneamente *Adviser*, che significa *Consulente*.
+In entrambe le versioni è presente una sottovoce del menù *Contabilità* chiamata erroneamente *Adviser*, la cui traduzione è *Consulente*.
 
 ![Odoo v.10.0](https://ibin.co/4Jzhp8qngC8f.png)
 
