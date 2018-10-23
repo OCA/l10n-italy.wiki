@@ -1,7 +1,7 @@
 * [Home](https://github.com/OCA/l10n-italy/wiki)
 * [Traduzioni](https://github.com/OCA/l10n-italy/wiki/Traduzioni)  
 
-  Glossari
+  [Glossari](https://github.com/OCA/l10n-italy/wiki/Glossari)
   * [Contabilità](https://github.com/OCA/l10n-italy/wiki/Glossario-contabilit%C3%A0)
   * [Magazzino](https://github.com/OCA/l10n-italy/wiki/Glossario-magazzino)
   
