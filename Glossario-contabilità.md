@@ -62,3 +62,13 @@
       riga
 
     Es. _invoice line_ è _riga fattura_.
+
+- **balance sheet**
+
+      Stato patrimoniale
+
+    La traduzione _foglio di bilancio_ è errata.
+
+- **income statement**
+
+      Conto economico
