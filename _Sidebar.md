@@ -8,5 +8,5 @@
   
   Altro
 
-  * [Segnalazioni](https://github.com/OCA/l10n-italy/wiki/Segnalazioni)
+  * [Segnalazioni](https://github.com/OCA/l10n-italy/wiki/Segnalazioni-traduzione)
   
