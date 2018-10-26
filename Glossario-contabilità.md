@@ -72,3 +72,11 @@
 - **income statement**
 
       Conto economico
+
+- **debit**
+
+      dare
+
+- **credit**
+
+      avere
