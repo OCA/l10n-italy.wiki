@@ -5,14 +5,14 @@
       fattura
 
     Termine riferito a una fattura cliente.  
-    Viene usato CLI per identificare univocamente il numero fattura, es. CLI/2018/0001
+    Viene usato FATT per identificare univocamente il numero fattura, es. FATT/2018/0001
 
 - **bill**
 
       fattura
 
     Termine riferito a una fattura fornitore.  
-    Viene usato FOR per identificare univocamente il numero fattura, es. FOR/2018/0001
+    Viene usato ACQ per identificare univocamente il numero fattura, es. ACQ/2018/0001
 
 - **bank statement**
 
