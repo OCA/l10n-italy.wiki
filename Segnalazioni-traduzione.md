@@ -23,9 +23,9 @@ Quando viene attivata la contabilità attraverso l'apposita casella di spunta, l
 
 #### Risoluzione
 
-È stata forzata la traduzione di *Invoicing* con *Contabilità*.
+Installando il modulo OCA l10n_it_account le voci di menù "Fatturazione" vengono sostituite con "Contabilità".
 
-https://www.transifex.com/odoo/odoo-11/translate/#it/account/119288010?q=text%3Ainvoicing
+https://github.com/OCA/l10n-italy/tree/11.0/l10n_it_account
 
 
 ### Versione 10.0 - 11.0
