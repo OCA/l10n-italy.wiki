@@ -19,7 +19,7 @@
 
   hr, hr_\*  
 
-* [Progetto](https://github.com/OCA/l10n-italy/wiki/Glossario-progetto)
+* [Progetti](https://github.com/OCA/l10n-italy/wiki/Glossario-progetti)
 
   project, project_\*, \*\_project
   
