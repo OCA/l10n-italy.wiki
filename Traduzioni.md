@@ -24,8 +24,8 @@ I prerequisiti di base necessari per poter procedere con la traduzioni sono:
 ## Metodo di lavoro
 
 1) Scegli un modulo semplice con poche stringhe e poco tradotto
-2) Fai richiesta di affidamento in [mailing list _italy_](https://odoo-community.org/groups) indicando il link al modulo.
-3) Una volta ricevuta conferma, inizia a tradurre seguendo [linee guida](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#linee-guida).
+2) Fai richiesta di affidamento in mailing list indicando il link al modulo.
+3) Una volta ricevuta conferma, inizia a tradurre seguendo le [linee guida](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#linee-guida).
 4) Una volta tradotto il modulo, avvisa in mailing list inviando una __nuova__
 mail con oggetto `[Traduzione] Richiesta revisione modulo
 <nome_modulo>`  fornendo nuovamente il link Transifex/weblate del modulo stesso.
