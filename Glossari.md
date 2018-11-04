@@ -4,22 +4,30 @@
 
 * [Contabilità](https://github.com/OCA/l10n-italy/wiki/Glossario-contabilit%C3%A0)
 
-  account, account_\*, \*\_account  
-  sale, sale_\*, \*\_sale  
-  purchase, purchase_\*, \*\_purchase  
-  point_of_sale, pos\_\*  
-  l10n_it_\*
+  | Modulo base     | Moduli collegati               |
+  | --------------- | ------------------------------ |
+  | _account_       | _account\_\*_ , _\*\_account_  |
+  | _sale_          | _sale\_\*_ , _\*\_sale_        |
+  | _purchase_      | _purchase\_*_ , _\*\_purchase_ |
+  | _point_of_sale_ | _pos\_\*_                      | 
+  | _l10n_it\_\*_   |                                |
 
 * [Magazzino/Logistica](https://github.com/OCA/l10n-italy/wiki/Glossario-magazzino)
 
-  stock, stock_\*, \*\_stock  
-  delivery, \*\_delivery
+  | Modulo base     | Moduli collegati               |
+  | --------------- | ------------------------------ |
+  | _stock_         | _stock\_\*_ , _\*\_stock_      |
+  | _delivery_      | _\*\_delivery_                 |
   
 * [Risorse umane](https://github.com/OCA/l10n-italy/wiki/Glossario-risorse-umane)
 
-  hr, hr_\*  
+  | Modulo base     | Moduli collegati               |
+  | --------------- | ------------------------------ |
+  | _hr_            | _hr\_\*_                       |
 
 * [Progetti](https://github.com/OCA/l10n-italy/wiki/Glossario-progetti)
 
-  project, project_\*, \*\_project
+  | Modulo base     | Moduli collegati               |
+  | --------------- | ------------------------------ |
+  | _project_       |   _project\_\*_, _\*\_project_ |
   
