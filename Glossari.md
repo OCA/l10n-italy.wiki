@@ -1,6 +1,13 @@
 
 ### Raccolta di glossari suddivisi per ambito di applicazione
 
+***
+
+* [Generale](https://github.com/OCA/l10n-italy/wiki/Glossario-generale)  
+
+  _Glossario comune a tutti i moduli Odoo/OCA._  
+
+***
 
 * [Contabilità](https://github.com/OCA/l10n-italy/wiki/Glossario-contabilit%C3%A0)
 
@@ -12,18 +19,24 @@
   | _point_of_sale_ | _pos\_\*_                      | 
   | _l10n_it\_\*_   |                                |
 
+***
+
 * [Magazzino/Logistica](https://github.com/OCA/l10n-italy/wiki/Glossario-magazzino)
 
   | Modulo base     | Moduli collegati               |
   | --------------- | ------------------------------ |
   | _stock_         | _stock\_\*_ , _\*\_stock_      |
   | _delivery_      | _\*\_delivery_                 |
+
+***
   
 * [Risorse umane](https://github.com/OCA/l10n-italy/wiki/Glossario-risorse-umane)
 
   | Modulo base     | Moduli collegati               |
   | --------------- | ------------------------------ |
   | _hr_            | _hr\_\*_                       |
+
+***
 
 * [Progetti](https://github.com/OCA/l10n-italy/wiki/Glossario-progetti)
 
