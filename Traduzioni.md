@@ -19,7 +19,7 @@ I prerequisiti di base necessari per poter procedere con la traduzioni sono:
 - Buona conoscenza dell'italiano
 - Buona conoscenza della materia
 - Buona conoscenza delle [linee guida](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#linee-guida)
-- Lettura e comprensione [del metodo di lavoro](https://github.com/OCA/l10n-italy/wiki/Metodo-lavoro-traduzioni)
+- Lettura e comprensione [del metodo di lavoro](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#metodo-lavoro)
 
 ***
 
