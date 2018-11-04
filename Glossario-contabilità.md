@@ -79,3 +79,16 @@
 - **credit**
 
       avere
+
+- **report**
+
+      rendiconto, (resoconto, rapporto)
+
+    In ambito economico/contabile la traduzione corretta è __rendiconto__.  
+    In ambito più generale usare _resoconto_, _rapporto_ ecc.
+
+- **reporting**
+
+      rendicontazione
+
+    Vedi anche **report**.
