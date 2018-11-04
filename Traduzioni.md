@@ -19,7 +19,24 @@ I prerequisiti di base necessari per poter procedere con la traduzioni sono:
 - Buona conoscenza dell'italiano
 - Buona conoscenza della materia
 - Buona conoscenza delle [linee guida](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#linee-guida)
-- Lettura e comprensione [del metodo di lavoro](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#metodo-lavoro)
+- Lettura e comprensione [del metodo di lavoro](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#metodo-di-lavoro)
+
+***
+
+## Metodo di lavoro
+
+1) Scegli un modulo semplice con poche stringhe e poco tradotto
+2) Fai richiesta di affidamento in [mailing list _italy_](https://odoo-community.org/groups) indicando il link al modulo.
+3) Una volta ricevuta conferma, inizia a tradurre seguendo [linee guida](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#linee-guida).
+4) Una volta tradotto il modulo, avvisa in mailing list inviando una __nuova__
+mail con oggetto `[Traduzione] Richiesta revisione modulo
+<nome_modulo>`  fornendo nuovamente il link Transifex/weblate del modulo stesso.
+
+A questo punto attendi la revisione in ML da parte degli altri e
+partecipa alla discussione, nel caso utilizza le correzioni riportate.
+Sarà poi cura di un revisore marcare le stringhe come revisionate in
+Transifex o togliere la spunta a "richiedi revisione" in weblate.
+La cosa sempre importante è comunicare e giustificare le proprie scelte.
 
 ***
 
