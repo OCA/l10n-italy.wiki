@@ -82,7 +82,7 @@ La cosa sempre importante è comunicare e giustificare le proprie scelte.
 
 + **Glossari dei moduli Odoo/OCA**
 
-    [Glossari](https://github.com/OCA/l10n-italy/wiki/Glossari) Odoo suddiviso per aree di competenza.  
+    [Glossari](https://github.com/OCA/l10n-italy/wiki/Glossari) Odoo suddivisi per aree di competenza.  
     Nelle tabelle sono indicati i moduli Odoo/OCA che ne fanno parte.
 
 **Nota bene**
