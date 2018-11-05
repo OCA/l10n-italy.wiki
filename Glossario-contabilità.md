@@ -33,8 +33,9 @@
 
 - **(accounting) journal**
 
-      registro contabile, libro contabile
-      libro giornale
+      registro contabile
+
+     In casi specifici potrebbe essere _libro giornale_.
 
 - **journal entry**
 
