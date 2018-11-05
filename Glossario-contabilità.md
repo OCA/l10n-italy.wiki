@@ -39,7 +39,7 @@
 
 - **journal entry**
 
-      registrazione contabile, scrittura contabile
+      registrazione contabile
 
 - **journal item**
 
