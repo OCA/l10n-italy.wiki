@@ -80,29 +80,16 @@ La cosa sempre importante è comunicare e giustificare le proprie scelte.
 
 ### Glossari Odoo
 
-+ **Glossario minimale moduli Odoo**
++ **Glossari dei moduli Odoo/OCA**
 
-    [Glossario minimale](https://github.com/OCA/l10n-italy/wiki/Glossari) Odoo suddiviso per moduli.
+    [Glossari](https://github.com/OCA/l10n-italy/wiki/Glossari) Odoo suddiviso per aree di competenza.  
+    Nelle tabelle sono indicati i moduli Odoo/OCA che ne fanno parte.
 
-+ **Glossario generale Odoo**
+**Nota bene**
 
-    [Qui](https://www.transifex.com/odoo/odoo-12/glossary/it/) si trova il glossario generale di Odoo in Transifex.
+A causa della poca flessibilità degli strumenti stessi, non vengono presi in considerazioni i glossari che si trovano in Transifex e in Weblate.
+Per le traduzioni fate quindi riferimento **solo** a quelli presenti in questa wiki.
 
-+ **Glossario OCA**
-
-    I glossari OCA sono divisi per repository (aree tematiche affini). Per accedere ai singoli glossari è necessario accedere a [Weblate](https://translation.odoo-community.org/), selezionare il repository della versione desiderata e fare clic sulla scheda glossari.
-
-    È anche possibile accedere direttamente al glossario desiderato creando l'url a partire dal nome repository e dalla versione di Odoo secondo questo schema.
-
-    `https://translation.odoo-community.org/projects/<nome-repository>-<versione-odoo>-0/#glossaries`
-
-    Esempio:
-
-    `<nome-repository> = account-financial-reporting`  
-    `<versione-odoo> = 11`
-
-    In questo caso l'URL di riferimento diventa:  
-    https://translation.odoo-community.org/projects/account-financial-reporting-11-0/#glossaries
 
 ### Ulteriori glossari
 
