@@ -65,13 +65,13 @@
 
 - **balance sheet**
 
-      Stato patrimoniale
+      stato patrimoniale
 
     La traduzione _foglio di bilancio_ è errata.
 
 - **income statement**
 
-      Conto economico
+      conto economico
 
 - **debit**
 
