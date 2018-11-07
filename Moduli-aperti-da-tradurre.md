@@ -17,86 +17,86 @@ dove:
 
 ## Moduli disponibili
 
-| Nome modulo                   | 10.0 | 11.0 | 12.0 | Note varie
-| ----------------------------- | ---- | ---- | ---- | ---------- 
-| account_bank_statement_import |      |      |      |      
-| account_budget                |      |      | N.D. |      
-| account_check_printing        |      |      |      |       
-| account_payment               | N.D  |      |      |       
-| account_test                  |      |      |      |       
-| account_voucher               |      |      |      |       
-| analytic                      |      |      |      |       
-| auth_ldap                     |      |      |      |     
-| auth_oauth                    |      |      |      |     
-| auth_signup                   |      |      |      |     
-| barcodes                      |      |      |      |
-| base_automation               | N.D. |      |      |
-| base_gengo                    |      |      |      |
-| base_import                   |      |      |      |
-| base_import_module            |      |      |      |
-| base_setup                    |      |      |      |  
-| base_sparse_field             | N.D. |      |      |
-| fetchmail                     |      |      |      |
-| google_calendar               |      |      |      |
-| google_drive                  |      |      |      |
-| hr_attendance                 |      |      |      |
-| hr_contract                   |      |      |      |
-| link_tracker                  |      |      |      |
-| membership                    |      |      |      |
-| mrp_byproduct                 |      |      |      |
-| note                          |      |      |      |
-| pad                           |      |      |      |
-| payment_paypal                |      |      |      |
-| portal                        |      |      |      |
-| pos_mercury                   |      |      |      |
-| product_expiry                |      |      |      |
-| product_margin                |      |      |      |
-| rating                        |      |      |      |
-| rating_project                |      |      | N.D. |
-| report_intrastat              |      |      | N.D. |
-| resource                      |      |      |      |
-| sale_crm                      |      |      |      |
-| sale_management               | N.D. |      |      |
-| sale_order_dates              |      |      | N.D. |
-| sale_payment                  | N.D. |      | N.D. |
-| sale_stock                    |      |      |      |
-| sale_timesheet                |      |      |      |
-| sales_team                    |      |      |      |
-| sms                           | N.D. |      |      |
-| stock_account                 |      |      |      |
-| stock_landed_costs            |      |      |      |
-| stock_picking_batch           | N.D. |      |      |
-| theme_bootswatch              |      |      | N.D. |
-| theme_default                 |      |      |      |
-| utm                           |      |      |      |
-| web_planner                   |      |      | N.D. |
-| web_settings_dashboard        |      |      |      |
-| web_tour                      |      |      |      |
-| website_crm                   |      |      |      |
-| website_customer              |      |      |      |
-| website_event                 |      |      |      |
-| website_event_questions       |      |      |      |
-| website_event_sale            |      |      |      |
-| website_form                  |      |      |      |
-| website_gengo                 |      |      |      |
-| website_hr_recruitment        |      |      |      |
-| website_links                 |      |      |      |
-| website_livechat              |      |      |      |
-| website_mail                  |      |      |      |
-| website_mail_channel          |      |      |      |
-| website_mass_mailing          |      |      |      |
-| website_membership            |      |      |      |
-| website_partner               |      |      |      |
-| website_rating                | N.D. |      |      |
-| website_rating_project        | N.D. |      | N.D. |
-| website_sale_comparison       | N.D. |      |      |
-| website_sale_delivery         |      |      |      |
-| website_sale_digital          |      |      |      |
-| website_sale_options          |      |      | N.D. |
-| website_sale_stock            |      |      |      |
-| website_sale_wishlist         | N.D. |      |      |
-| website_theme_install         |      |      |      |
-| website_twitter               |      |      |      |
+| Nome modulo                   | 10.0 | 11.0 | 12.0 | Traduttore | Note varie
+| ----------------------------- | ---- | ---- | ---- | ---------- | ----------
+| account_bank_statement_import |      |      |      |            |
+| account_budget                |      |      | N.D. |            |
+| account_check_printing        |      |      |      |            |
+| account_payment               | N.D  |      |      |            |
+| account_test                  |      |      |      |            |
+| account_voucher               |      |      |      |            |
+| analytic                      |      |      |      |            |
+| auth_ldap                     |      |      |      |            |
+| auth_oauth                    |      |      |      |            |
+| auth_signup                   |      |      |      |            |
+| barcodes                      |      |      |      |            |
+| base_automation               | N.D. |      |      |            |
+| base_gengo                    |      |      |      |            |
+| base_import                   |      |      |      |            |
+| base_import_module            |      |      |      |            |
+| base_setup                    |      |      |      |            |
+| base_sparse_field             | N.D. |      |      |            |
+| fetchmail                     |      |      |      |            |
+| google_calendar               |      |      |      |            |
+| google_drive                  |      |      |      |            |
+| hr_attendance                 |      |      |      |            |
+| hr_contract                   |      |      |      |            |
+| link_tracker                  |      |      |      |            |
+| membership                    |      |      |      |            |
+| mrp_byproduct                 |      |      |      |            |
+| note                          |      |      |      |            |
+| pad                           |      |      |      |            |
+| payment_paypal                |      |      |      |            |
+| portal                        |      |      |      |            |
+| pos_mercury                   |      |      |      |            |
+| product_expiry                |      |      |      |            |
+| product_margin                |      |      |      |            |
+| rating                        |      |      |      |            |
+| rating_project                |      |      | N.D. |            |
+| report_intrastat              |      |      | N.D. |            |
+| resource                      |      |      |      |            |
+| sale_crm                      |      |      |      |            |
+| sale_management               | N.D. |      |      |            |
+| sale_order_dates              |      |      | N.D. |            |
+| sale_payment                  | N.D. |      | N.D. |            |
+| sale_stock                    |      |      |      |            |
+| sale_timesheet                |      |      |      |            |
+| sales_team                    |      |      |      |            |
+| sms                           | N.D. |      |      |            |
+| stock_account                 |      |      |      |            |
+| stock_landed_costs            |      |      |      |            |
+| stock_picking_batch           | N.D. |      |      |            |
+| theme_bootswatch              |      |      | N.D. |            |
+| theme_default                 |      |      |      |            |
+| utm                           |      |      |      |            |
+| web_planner                   |      |      | N.D. |            |
+| web_settings_dashboard        |      |      |      |            |
+| web_tour                      |      |      |      |            |
+| website_crm                   |      |      |      |            |
+| website_customer              |      |      |      |            |
+| website_event                 |      |      |      |            |
+| website_event_questions       |      |      |      |            |
+| website_event_sale            |      |      |      |            |
+| website_form                  |      |      |      |            |
+| website_gengo                 |      |      |      |            |
+| website_hr_recruitment        |      |      |      |            |
+| website_links                 |      |      |      |            |
+| website_livechat              |      |      |      |            |
+| website_mail                  |      |      |      |            |
+| website_mail_channel          |      |      |      |            |
+| website_mass_mailing          |      |      |      |            |
+| website_membership            |      |      |      |            |
+| website_partner               |      |      |      |            |
+| website_rating                | N.D. |      |      |            |
+| website_rating_project        | N.D. |      | N.D. |            |
+| website_sale_comparison       | N.D. |      |      |            |
+| website_sale_delivery         |      |      |      |            |
+| website_sale_digital          |      |      |      |            |
+| website_sale_options          |      |      | N.D. |            |
+| website_sale_stock            |      |      |      |            |
+| website_sale_wishlist         | N.D. |      |      |            |
+| website_theme_install         |      |      |      |            |
+| website_twitter               |      |      |      |            |
 
 
 | Nome modulo                   | 10.0                                                                                      | 11.0                                                                                      | 12.0                                                                                      |  Note varie
