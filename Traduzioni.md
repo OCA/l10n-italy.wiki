@@ -23,7 +23,7 @@ I prerequisiti di base necessari per poter procedere con la traduzioni sono:
 
 ## Metodo di lavoro
 
-1) Scegli un modulo semplice con poche stringhe e poco tradotto
+1) Scegli un modulo semplice con poche stringhe e poco tradotto consultando [questo elenco](https://github.com/OCA/l10n-italy/wiki/Moduli-aperti-da-tradurre).
 2) Fai richiesta di affidamento in mailing list inviando una email con oggetto  
    `[Traduzioni] [Affidamento] <nome_modulo> <10.0 / 11.0 / 12.0 >`  
    fornendo il collegamento Transifex/Weblate al modulo.
