@@ -98,6 +98,7 @@ dove:
 | website_theme_install         |      |      |      |            |
 | website_twitter               |      |      |      |            |
 
+<!--
 
 | Nome modulo                   | 10.0                                                                                      | OK        | 11.0                                                                                      | OK        | 12.0                                                                                      | OK        | Traduttore|  Note varie
 | ----------------------------- | ----                                                                                      | ----------| ----                                                                                      | ----------| ----                                                                                      | ----------|  ----|  ----
@@ -180,4 +181,4 @@ dove:
 | website_theme_install         | [10.0](https://www.transifex.com/odoo/odoo-10/translate/#it/website_theme_install)        |           | [11.0](https://www.transifex.com/odoo/11/translate/#it/website_theme_install)             |           | [12.0](https://www.transifex.com/odoo/12/translate/#it/website_theme_install)             |           | | 
 | website_twitter               | [10.0](https://www.transifex.com/odoo/odoo-10/translate/#it/website_twitter)              |           | [11.0](https://www.transifex.com/odoo/11/translate/#it/website_twitter)                   |           | [12.0](https://www.transifex.com/odoo/12/translate/#it/website_twitter)                   |           | | 
 
-
+-->
