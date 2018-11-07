@@ -64,3 +64,16 @@ dove:
 | sales_team                    |      |      |      |
 | sms                           |      |      |      |
 | stock_account                 |      |      |      |
+| stock_landed_costs            |      |      |      |
+| stock_picking_batch           |      |      |      |
+| theme_bootswatch              |      |      |      |
+| theme_default                 |      |      |      |
+| utm                           |      |      |      |
+| web_planner                   |      |      |      |
+| web_settings_dashboard        |      |      |      |
+| web_tour                      |      |      |      |
+| website_crm                   |      |      |      |
+| website_customer              |      |      |      |
+| website_event                 |      |      |      |
+| website_event_questions       |      |      |      |
+| website_event_sale            |      |      |      |
