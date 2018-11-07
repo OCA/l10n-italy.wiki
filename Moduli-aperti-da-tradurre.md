@@ -17,8 +17,8 @@ dove:
 
 ## Moduli disponibili
 
-| Nome modulo                   | 10.0 | 11.0 | 12.0 | Note 
-| ----------------------------- | ---- | ---- | ---- | ---- 
+| Nome modulo                   | 10.0 | 11.0 | 12.0 | Note varie
+| ----------------------------- | ---- | ---- | ---- | ---------- 
 | account_bank_statement_import |      |      |      |      
 | account_budget                |      |      | N.D. |      
 | account_check_printing        |      |      |      |       
