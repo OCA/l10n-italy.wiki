@@ -93,3 +93,7 @@
       rendicontazione
 
     Vedi anche **report**.
+
+- **expense**
+
+      nota spese
