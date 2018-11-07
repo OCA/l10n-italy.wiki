@@ -1,14 +1,18 @@
 * [Home](https://github.com/OCA/l10n-italy/wiki)
-* [Traduzioni](https://github.com/OCA/l10n-italy/wiki/Traduzioni)  
+* Traduzioni
 
-  [Glossari](https://github.com/OCA/l10n-italy/wiki/Glossari)
-  * [Generale](https://github.com/OCA/l10n-italy/wiki/Glossario-generale)  
-  * [Contabilità](https://github.com/OCA/l10n-italy/wiki/Glossario-contabilit%C3%A0)
-  * [Magazzino](https://github.com/OCA/l10n-italy/wiki/Glossario-magazzino)
-  * [Risorse umane](https://github.com/OCA/l10n-italy/wiki/Glossario-risorse-umane)
-  * [Progetti](https://github.com/OCA/l10n-italy/wiki/Glossario-progetti)
+  * [Gestione delle traduzioni](https://github.com/OCA/l10n-italy/wiki/Traduzioni)  
+
+  * [Moduli aperti da tradurre](https://github.com/OCA/l10n-italy/wiki/Moduli-aperti-da-tradurre)  
+
+  * [Glossari](https://github.com/OCA/l10n-italy/wiki/Glossari)
+    * [Generale](https://github.com/OCA/l10n-italy/wiki/Glossario-generale)  
+    * [Contabilità](https://github.com/OCA/l10n-italy/wiki/Glossario-contabilit%C3%A0)
+    * [Magazzino](https://github.com/OCA/l10n-italy/wiki/Glossario-magazzino)
+    * [Risorse umane](https://github.com/OCA/l10n-italy/wiki/Glossario-risorse-umane)
+    * [Progetti](https://github.com/OCA/l10n-italy/wiki/Glossario-progetti)
   
-  Altro
+  * Altro
 
-  * [Segnalazioni](https://github.com/OCA/l10n-italy/wiki/Segnalazioni-traduzione)
+    * [Segnalazioni](https://github.com/OCA/l10n-italy/wiki/Segnalazioni-traduzione)
   
