@@ -11,36 +11,36 @@
 
 * [Contabilità](https://github.com/OCA/l10n-italy/wiki/Glossario-contabilit%C3%A0)
 
-  | Modulo base     | Moduli collegati               |
-  | --------------- | ------------------------------ |
-  | _account_       | _account\_\*_ , _\*\_account_  |
-  | _sale_          | _sale\_\*_ , _\*\_sale_        |
-  | _purchase_      | _purchase\_*_ , _\*\_purchase_ |
-  | _point_of_sale_ | _pos\_\*_                      | 
-  | _l10n_it\_\*_   |                                |
+  | Modulo principale | Moduli collegati               |
+  | ----------------- | ------------------------------ |
+  | _account_         | _account\_\*_ , _\*\_account_  |
+  | _sale_            | _sale\_\*_ , _\*\_sale_        |
+  | _purchase_        | _purchase\_*_ , _\*\_purchase_ |
+  | _point_of_sale_   | _pos\_\*_                      | 
+  | _l10n_it\_\*_     |                                |
 
 ***
 
 * [Magazzino/Logistica](https://github.com/OCA/l10n-italy/wiki/Glossario-magazzino)
 
-  | Modulo base     | Moduli collegati               |
-  | --------------- | ------------------------------ |
-  | _stock_         | _stock\_\*_ , _\*\_stock_      |
-  | _delivery_      | _\*\_delivery_                 |
+  | Modulo principale | Moduli collegati               |
+  | ----------------- | ------------------------------ |
+  | _stock_           | _stock\_\*_ , _\*\_stock_      |
+  | _delivery_        | _\*\_delivery_                 |
 
 ***
   
 * [Risorse umane](https://github.com/OCA/l10n-italy/wiki/Glossario-risorse-umane)
 
-  | Modulo base     | Moduli collegati               |
-  | --------------- | ------------------------------ |
-  | _hr_            | _hr\_\*_                       |
+  | Modulo principale | Moduli collegati               |
+  | ----------------- | ------------------------------ |
+  | _hr_              | _hr\_\*_                       |
 
 ***
 
 * [Progetti](https://github.com/OCA/l10n-italy/wiki/Glossario-progetti)
 
-  | Modulo base     | Moduli collegati               |
-  | --------------- | ------------------------------ |
-  | _project_       |   _project\_\*_, _\*\_project_ |
+  | Modulo principale | Moduli collegati               |
+  | ----------------- | ------------------------------ |
+  | _project_         |   _project\_\*_, _\*\_project_ |
   
