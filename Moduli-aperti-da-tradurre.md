@@ -46,7 +46,6 @@ dove:
 | mrp_byproduct                 |      |      |      |            |
 | note                          |      |      |      |            |
 | pad                           |      |      |      |            |
-| payment_paypal                |      |      |      |            |
 | portal                        |      |      |      |            |
 | pos_mercury                   |      |      |      |            |
 | product_expiry                |      |      |      |            |
@@ -129,7 +128,6 @@ dove:
 | mrp_byproduct                 | [10.0](https://www.transifex.com/odoo/odoo-10/translate/#it/mrp_byproduct)                |           | [11.0](https://www.transifex.com/odoo/11/translate/#it/mrp_byproduct)                     |           | [12.0](https://www.transifex.com/odoo/12/translate/#it/mrp_byproduct)                     |           | | 
 | note                          | [10.0](https://www.transifex.com/odoo/odoo-10/translate/#it/note)                         |           | [11.0](https://www.transifex.com/odoo/11/translate/#it/note)                              |           | [12.0](https://www.transifex.com/odoo/12/translate/#it/note)                              |           | | 
 | pad                           | [10.0](https://www.transifex.com/odoo/odoo-10/translate/#it/pad)                          |           | [11.0](https://www.transifex.com/odoo/11/translate/#it/pad)                               |           | [12.0](https://www.transifex.com/odoo/12/translate/#it/pad)                               |           | | 
-| payment_paypal                | [10.0](https://www.transifex.com/odoo/odoo-10/translate/#it/payment_paypal)               |           | [11.0](https://www.transifex.com/odoo/11/translate/#it/payment_paypal)                    |           | [12.0](https://www.transifex.com/odoo/12/translate/#it/payment_paypal)                    |           | | 
 | portal                        | [10.0](https://www.transifex.com/odoo/odoo-10/translate/#it/portal)                       |           | [11.0](https://www.transifex.com/odoo/11/translate/#it/portal)                            |           | [12.0](https://www.transifex.com/odoo/12/translate/#it/portal)                            |           | | 
 | pos_mercury                   | [10.0](https://www.transifex.com/odoo/odoo-10/translate/#it/pos_mercury)                  |           | [11.0](https://www.transifex.com/odoo/11/translate/#it/pos_mercury)                       |           | [12.0](https://www.transifex.com/odoo/12/translate/#it/pos_mercury)                       |           | | 
 | product_expiry                | [10.0](https://www.transifex.com/odoo/odoo-10/translate/#it/product_expiry)               |           | [11.0](https://www.transifex.com/odoo/11/translate/#it/product_expiry)                    |           | [12.0](https://www.transifex.com/odoo/12/translate/#it/product_expiry)                    |           | | 
