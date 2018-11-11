@@ -22,7 +22,6 @@ dove:
 | account_bank_statement_import |      |      |      |            |
 | account_budget                |      |      | N.D. |            |
 | account_check_printing        |      |      |      |            |
-| account_payment               | N.D  |      |      |            |
 | account_test                  |      |      |      |            |
 | account_voucher               |      |      |      |            |
 | analytic                      |      |      |      |            |
@@ -104,7 +103,6 @@ dove:
 | account_bank_statement_import | [10.0](https://www.transifex.com/odoo/odoo-10/translate/#it/account_bank_statement_import)|           | [11.0](https://www.transifex.com/odoo/11/translate/#it/account_bank_statement_import)     |           | [12.0](https://www.transifex.com/odoo/12/translate/#it/account_bank_statement_import)     |           | | 
 | account_budget                | [10.0](https://www.transifex.com/odoo/odoo-10/translate/#it/account_budget)               |           | [11.0](https://www.transifex.com/odoo/11/translate/#it/account_budget)                    |           | N.D.                                                                                      |           | | 
 | account_check_printing        | [10.0](https://www.transifex.com/odoo/odoo-10/translate/#it/account_check_printing)       |           | [11.0](https://www.transifex.com/odoo/11/translate/#it/account_check_printing)            |           | [12.0](https://www.transifex.com/odoo/12/translate/#it/account_check_printing)            |           | | 
-| account_payment               | N.D                                                                                       |           | [11.0](https://www.transifex.com/odoo/11/translate/#it/account_payment)                   |           | [12.0](https://www.transifex.com/odoo/12/translate/#it/account_payment)                   |           | | 
 | account_test                  | [10.0](https://www.transifex.com/odoo/odoo-10/translate/#it/account_test)                 |           | [11.0](https://www.transifex.com/odoo/11/translate/#it/account_test)                      |           | [12.0](https://www.transifex.com/odoo/12/translate/#it/account_test)                      |           | | 
 | account_voucher               | [10.0](https://www.transifex.com/odoo/odoo-10/translate/#it/account_voucher)              |           | [11.0](https://www.transifex.com/odoo/11/translate/#it/account_voucher)                   |           | [12.0](https://www.transifex.com/odoo/12/translate/#it/account_voucher)                   |           | | 
 | analytic                      | [10.0](https://www.transifex.com/odoo/odoo-10/translate/#it/analytic)                     |           | [11.0](https://www.transifex.com/odoo/11/translate/#it/analytic)                          |           | [12.0](https://www.transifex.com/odoo/12/translate/#it/analytic)                          |           | | 
