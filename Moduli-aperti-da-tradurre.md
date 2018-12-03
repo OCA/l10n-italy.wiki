@@ -41,7 +41,7 @@ dove:
 | hr_attendance                 |      |      |      |            |
 | hr_contract                   |      |      |      |            |
 | link_tracker                  |      |      |      |            |
-| membership                    |      |      |      |            |
+| membership                    |      | SC   |      | Stefano C. |
 | mrp_byproduct                 |      |      |      |            |
 | note                          |      |      |      |            |
 | pad                           |      |      |      |            |
