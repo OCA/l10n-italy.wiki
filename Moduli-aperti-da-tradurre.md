@@ -35,7 +35,6 @@ dove:
 | base_import_module            |      |      |      |            |
 | base_setup                    |      |      |      |            |
 | base_sparse_field             | N.D. |      |      |            |
-| fetchmail                     |      |      |      |            |
 | google_calendar               |      |      |      |            |
 | google_drive                  |      |      |      |            |
 | hr_attendance                 |      |      |      |            |
@@ -68,7 +67,6 @@ dove:
 | theme_default                 |      |      |      |            |
 | utm                           |      |      |      |            |
 | web_planner                   |      |      | N.D. |            |
-| web_settings_dashboard        |      |      |      |            |
 | web_tour                      |      |      |      |            |
 | website_crm                   |      |      |      |            |
 | website_customer              |      |      |      |            |
