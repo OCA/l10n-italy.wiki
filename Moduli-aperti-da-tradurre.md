@@ -28,7 +28,7 @@ dove:
 | auth_ldap                     |      |      |      |            |
 | auth_oauth                    |      |      |      |            |
 | auth_signup                   |      |      |      |            |
-| barcodes                      |      |      |      |            |
+| barcodes                      |      | SC   |      | Stefano C. |
 | base_automation               | N.D. |      |      |            |
 | base_gengo                    |      |      |      |            |
 | base_import                   |      |      |      |            |
