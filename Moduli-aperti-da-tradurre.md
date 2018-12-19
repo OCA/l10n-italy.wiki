@@ -33,7 +33,6 @@ dove:
 | base_gengo                    |      |      |      |            |
 | base_import                   |      |      |      |            |
 | base_import_module            |      |      |      |            |
-| base_setup                    |      |      |      |            |
 | base_sparse_field             | N.D. |      |      |            |
 | google_calendar               |      |      |      |            |
 | google_drive                  |      |      |      |            |
