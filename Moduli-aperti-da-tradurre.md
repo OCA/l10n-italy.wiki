@@ -24,7 +24,6 @@ dove:
 | account_check_printing        |      |      |      |            |
 | account_test                  |      |      |      |            |
 | account_voucher               |      |      |      |            |
-| analytic                      |      |      |      |            |
 | auth_ldap                     |      |      |      |            |
 | auth_oauth                    |      |      |      |            |
 | auth_signup                   |      |      |      |            |
