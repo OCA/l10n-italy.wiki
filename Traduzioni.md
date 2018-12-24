@@ -87,7 +87,7 @@ La cosa sempre importante è comunicare e giustificare le proprie scelte.
 
 ### Traduzioni di riferimento
  
-+ **[Traduzioni di riferimento Odoo/OCA](https://github.com/OCA/l10n-italy/wiki/Traduzioni-di-riferimento)
++ **[Traduzioni di riferimento Odoo/OCA](https://github.com/OCA/l10n-italy/wiki/Traduzioni-di-riferimento)**
 
     In questa pagina sono indicate le traduzioni delle stringhe di uso comune presenti nella maggior  
     parte dei moduli Odoo. Sono il punto di riferimento per mantenere uniformità di traduzione nei  
