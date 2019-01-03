@@ -15,13 +15,15 @@
 
 - **bank statement**
 
-      rendiconto bancario, estratto conto bancario
+      estratto conto bancario, rendiconto bancario
 
-    Preferibile la prima se lo spazio di visualizzazione è limitato. Una volta scelta, la traduzione deve essere uniforme all'interno di tutto il modulo.
+    Usare la seconda se lo spazio di visualizzazione è limitato. Una volta scelta, la traduzione deve essere uniforme all'interno di tutto il modulo.
 
 - **post, to**
 
       registrare
+
+     Se si riferisce a registrazioni contabili va tradotto con generare (registrazioni), vedi *post entry, to*.
 
 - **post entry, to**
 
