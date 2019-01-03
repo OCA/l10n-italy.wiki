@@ -85,10 +85,10 @@
 
 - **report**
 
-      rendiconto, (resoconto, rapporto)
+      rendiconto, resoconto, documento
 
     In ambito economico/contabile la traduzione corretta è __rendiconto__.  
-    In ambito più generale usare _resoconto_, _rapporto_ ecc.
+    A seconda del contesto la traduzione potrebbe anche essere _resoconto_ (termine più generico di rendiconto) oppure _documento_.
 
 - **reporting**
 
