@@ -69,7 +69,7 @@ dove:
 | website_crm                   |      |      |      |            |
 | website_customer              |      |      |      |            |
 | website_event                 |      |  SC  |      | Stefano C. |
-| website_event_questions       |      |      |      |            |
+| website_event_questions       |      |  SC  |      | Stefano C. |
 | website_event_sale            |      |      |      |            |
 | website_form                  |      |      |      |            |
 | website_gengo                 |      |      |      |            |
