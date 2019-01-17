@@ -72,7 +72,7 @@ dove:
 | website_event_questions       |      |  SC  |      | Stefano C. |
 | website_event_sale            |      |  SC  |      | Stefano C. |
 | website_form                  |      |  SC  |      | Stefano C. |
-| website_gengo                 |      |      |      |            |
+| website_gengo                 |      |  SC  |      | Stefano C. |
 | website_hr_recruitment        |      |      |      |            |
 | website_links                 |      |      |      |            |
 | website_livechat              |      |      |      |            |
