@@ -29,7 +29,7 @@ dove:
 | auth_signup                   |      |      |      |            |
 | barcodes                      |      | SC   |      | Stefano C. |
 | base_automation               | N.D. |      |      |            |
-| base_gengo                    |      |      |      |            |
+| base_gengo                    |      | SC   |      | Stefano C. |
 | base_import                   |      |      |      |            |
 | base_import_module            |      |      |      |            |
 | base_sparse_field             | N.D. |      |      |            |
