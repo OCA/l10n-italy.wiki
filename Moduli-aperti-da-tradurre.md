@@ -74,7 +74,7 @@ dove:
 | website_form                  |      |  SC  |      | Stefano C. |
 | website_gengo                 |      |  SC  |      | Stefano C. |
 | website_hr_recruitment        |      |      |      |            |
-| website_links                 |      |      |      |            |
+| website_links                 |      |  SC  |      | Stefano C. |
 | website_livechat              |      |      |      |            |
 | website_mail                  |      |      |      |            |
 | website_mail_channel          |      |      |      |            |
