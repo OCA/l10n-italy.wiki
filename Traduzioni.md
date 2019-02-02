@@ -77,6 +77,7 @@ La cosa sempre importante è comunicare e giustificare le proprie scelte.
 ### Glossari di base
 * Un glossario dei termini più comuni: http://www.linux.it/tp/glossario.html
 * Un glossario dei termini tipografici: http://tp.linux.it/glossario-tipografia.html
+* Un glossario della logistica: http://www.ilglossariodellalogistica.it
 
 ### Glossari Odoo
 
