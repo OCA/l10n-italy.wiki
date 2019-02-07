@@ -1,17 +1,21 @@
+Glossario dell'Agenzia delle Entrate:
+
+https://www.agenziaentrate.gov.it/wps/portal/english/glossary
+
 
 - **invoice**
 
       fattura
 
     Termine riferito a una fattura cliente.  
-    Viene usato FATT per identificare univocamente il numero fattura, es. FATT/2018/0001
+    Viene usato FATT (predefinito) per identificare univocamente il numero fattura, es. FATT/2018/0001
 
 - **bill**
 
       fattura
 
     Termine riferito a una fattura fornitore.  
-    Viene usato ACQ per identificare univocamente il numero fattura, es. ACQ/2018/0001
+    Viene usato ACQ (predefinito) per identificare univocamente il numero fattura, es. ACQ/2018/0001
 
 - **bank statement**
 
@@ -69,7 +73,7 @@
 
       stato patrimoniale
 
-    La traduzione _foglio di bilancio_ è errata.
+    N.B.: la traduzione _foglio di bilancio_ è errata.
 
 - **income statement**
 
