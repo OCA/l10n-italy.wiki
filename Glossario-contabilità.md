@@ -1,6 +1,9 @@
 Glossario dell'Agenzia delle Entrate:
 
-https://www.agenziaentrate.gov.it/wps/portal/english/glossary
+https://www.agenziaentrate.gov.it/wps/portal/english/glossary    
+
+
+***
 
 
 - **invoice**
