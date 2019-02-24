@@ -119,8 +119,6 @@ https://www.agenziaentrate.gov.it/wps/portal/english/glossary
 
     Vedi anche **report**.
 
--  **adjustment**
+- **adjustment**
 
       compensazione
-
-
