@@ -58,13 +58,17 @@ https://www.agenziaentrate.gov.it/wps/portal/english/glossary
 
       registro vendite
 
-- **cash journal**
-
-      registro cassa
-
 - **invoice journal**
 
       registro fatture
+
+- **cash journal**
+
+      registro di cassa
+
+- **cash register**
+
+      registratore di cassa
 
 - **line**
 
