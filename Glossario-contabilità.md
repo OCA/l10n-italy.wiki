@@ -70,6 +70,18 @@ https://www.agenziaentrate.gov.it/wps/portal/english/glossary
 
       registratore di cassa
 
+- **income account**
+
+      conto di ricavo
+
+- **expense account**
+
+      conto di costo
+
+- **expense**
+
+      nota spese
+
 - **line**
 
       riga
@@ -107,6 +119,8 @@ https://www.agenziaentrate.gov.it/wps/portal/english/glossary
 
     Vedi anche **report**.
 
-- **expense**
+-  **adjustment**
 
-      nota spese
+      compensazione
+
+
