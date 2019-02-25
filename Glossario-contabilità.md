@@ -108,10 +108,11 @@ https://www.agenziaentrate.gov.it/wps/portal/english/glossary
 
 - **report**
 
-      rendiconto, resoconto, documento
+      rendiconto, resoconto, documento, dichiarazione
 
     In ambito economico/contabile la traduzione corretta è __rendiconto__.  
     A seconda del contesto la traduzione potrebbe anche essere _resoconto_ (termine più generico di rendiconto) oppure _documento_.
+    In ambito IVA in genere va tradotto con _dichiarazione_.
 
 - **reporting**
 
