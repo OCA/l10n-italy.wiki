@@ -9,7 +9,7 @@ Ogni gruppo ha il compito di assicurarsi che le correzioni o le nuove funzionali
 
 Per facilitare la tracciatura delle correzioni/migliorie sulle varie versioni, potrà essere aperta una issue con la descrizione, tramite use case, del problema o della nuova funzionalità, che verrà chiusa quando tutte le versioni saranno aggiornate.
 
-Di seguito sono elencati i sottogruppi, per versione di odoo
+## Sottogruppi
 
 ### 8.0
 
