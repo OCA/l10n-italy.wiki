@@ -15,6 +15,10 @@ Per facilitare la tracciatura delle correzioni/migliorie sulle varie versioni, p
 
  - [Sergio Corato](https://github.com/sergiocorato)
 
+### 9.0
+
+Non supportata
+
 ### 10.0
 
 ### 11.0
