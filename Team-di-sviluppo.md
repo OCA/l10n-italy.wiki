@@ -21,4 +21,4 @@ Per facilitare la tracciatura delle correzioni/migliorie sulle varie versioni, p
 
 ### 12.0
 
- - [Lorenzo Battistini](https://github.com/sergiocorato)
+ - [Lorenzo Battistini](https://github.com/eLBati)
