@@ -11,8 +11,6 @@
     * [Magazzino / Logistica](https://github.com/OCA/l10n-italy/wiki/Glossario-magazzino)
     * [Risorse umane](https://github.com/OCA/l10n-italy/wiki/Glossario-risorse-umane)
     * [Progetti](https://github.com/OCA/l10n-italy/wiki/Glossario-progetti)
-  
-  * [Traduzioni di riferimento](https://github.com/OCA/l10n-italy/wiki/Traduzioni-di-riferimento)
 
   * Altro
 
