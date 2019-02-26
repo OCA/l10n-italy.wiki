@@ -22,6 +22,9 @@ Non supportata
 ### 10.0
 
  - Marco Calcagni - [@AS400it](https://github.com/AS400it)
+ - Sergio Corato - [@sergiocorato](https://github.com/sergiocorato)
+ - Lorenzo Battistini - [@eLBati](https://github.com/eLBati)
+ - Nicola Malcontenti - [@hurrinico](https://github.com/hurrinico)
 
 ### 11.0
 
@@ -30,3 +33,4 @@ Non supportata
 ### 12.0
 
  - Lorenzo Battistini - [@eLBati](https://github.com/eLBati)
+ - Nicola Malcontenti - [@hurrinico](https://github.com/hurrinico)
