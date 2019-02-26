@@ -2,7 +2,7 @@
 
 Il team OCA Italia, oltre a portare avanti lo sviluppo dei moduli di localizzazione italiana, si occupa di tenere il più possibile allineati tali moduli fra le varie versioni di odoo.
 
-Su github il team corrisponde a [odoo-italia/developers](https://github.com/orgs/odoo-italia/teams/developers) ed è possibile notificare tale gruppo nelle issue o nelle PR con `@odoo-italia/developers`.
+Su github il team corrisponde a [OCA/local-italy-developers](https://github.com/orgs/OCA/teams/local-italy-developers) ed è possibile notificare tale gruppo nelle issue o nelle PR con `@OCA/local-italy-developers`.
 
 Il team è diviso in sottogruppi, uno per versione di odoo supportata.
 Ogni gruppo ha il compito di assicurarsi che le correzioni o le nuove funzionalità proposte sulle altre versioni vengano correttamente applicate sulla versione di propria competenza.
