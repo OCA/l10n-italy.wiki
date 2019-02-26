@@ -4,20 +4,23 @@
 
       bacheca
 
-- **wizard**
+- **follower**
 
-      procedura guidata
+      follower
 
-    Se dalla stringa è chiaro il contesto anche solo _procedura_.
+- **partner**
+
+      partner
 
 - **template**
 
       modello
 
-- **follower**
+- **wizard**
 
-      follower
+      procedura guidata
 
+    Se dalla stringa è chiaro il contesto anche solo _procedura_.
 
 ## Stringhe comuni
 
