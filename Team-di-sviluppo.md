@@ -14,6 +14,7 @@ Per facilitare la tracciatura delle correzioni/migliorie sulle varie versioni, p
 ### 8.0
 
  - Sergio Corato - [@sergiocorato](https://github.com/sergiocorato)
+ - Andrea Cometa - [@scigghia](https://github.com/scigghia)
 
 ### 9.0
 
@@ -25,6 +26,7 @@ Non supportata
  - Sergio Corato - [@sergiocorato](https://github.com/sergiocorato)
  - Lorenzo Battistini - [@eLBati](https://github.com/eLBati)
  - Nicola Malcontenti - [@hurrinico](https://github.com/hurrinico)
+ - Andrea Cometa - [@scigghia](https://github.com/scigghia)
 
 ### 11.0
 
