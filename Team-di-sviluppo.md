@@ -22,7 +22,6 @@ Non supportata
 ### 10.0
 
  - Marco Calcagni - [@AS400it](https://github.com/AS400it)
- - Antonio Vigliotti - [@zeroincombenze](https://github.com/zeroincombenze)
 
 ### 11.0
 
