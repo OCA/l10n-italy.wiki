@@ -15,6 +15,7 @@ Per facilitare la tracciatura delle correzioni/migliorie sulle varie versioni, p
 
  - Sergio Corato - [@sergiocorato](https://github.com/sergiocorato)
  - Andrea Cometa - [@scigghia](https://github.com/scigghia)
+ - Francesco Apruzzese - [@OpenCode](https://github.com/OpenCode)
 
 ### 9.0
 
@@ -27,6 +28,7 @@ Non supportata
  - Lorenzo Battistini - [@eLBati](https://github.com/eLBati)
  - Nicola Malcontenti - [@hurrinico](https://github.com/hurrinico)
  - Andrea Cometa - [@scigghia](https://github.com/scigghia)
+ - Francesco Apruzzese - [@OpenCode](https://github.com/OpenCode)
 
 ### 11.0
 
