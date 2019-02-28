@@ -29,6 +29,7 @@ Non supportata
  - Nicola Malcontenti - [@hurrinico](https://github.com/hurrinico)
  - Andrea Cometa - [@scigghia](https://github.com/scigghia)
  - Francesco Apruzzese - [@OpenCode](https://github.com/OpenCode)
+ - Alex Comba - [@tafaRU](https://github.com/tafaRU)
 
 ### 11.0
 
@@ -38,3 +39,4 @@ Non supportata
 
  - Lorenzo Battistini - [@eLBati](https://github.com/eLBati)
  - Nicola Malcontenti - [@hurrinico](https://github.com/hurrinico)
+ - Alex Comba - [@tafaRU](https://github.com/tafaRU)
