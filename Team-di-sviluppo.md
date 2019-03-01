@@ -34,6 +34,7 @@ Non supportata
 ### 11.0
 
  - Lara Baggio - [@labaggio](https://github.com/labaggio)
+ - Davide Corio - [@dcorio](https://github.com/dcorio)
 
 ### 12.0
 
