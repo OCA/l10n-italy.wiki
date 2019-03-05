@@ -41,3 +41,4 @@ Non supportata
  - Lorenzo Battistini - [@eLBati](https://github.com/eLBati)
  - Nicola Malcontenti - [@hurrinico](https://github.com/hurrinico)
  - Alex Comba - [@tafaRU](https://github.com/tafaRU)
+ - Sergio Zanchetta - [@primes2h](https://github.com/primes2h)
