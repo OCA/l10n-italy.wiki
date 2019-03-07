@@ -7,8 +7,15 @@ Su github il team corrisponde a [OCA/local-italy-developers](https://github.com/
 Il team è diviso in sottogruppi, uno per versione di odoo supportata.
 Ogni gruppo ha il compito di assicurarsi che le correzioni o le nuove funzionalità proposte sulle altre versioni vengano correttamente applicate sulla versione di propria competenza.
 
-Per facilitare la tracciatura delle correzioni/migliorie sulle varie versioni, potrà essere aperta una issue con la descrizione, tramite use case, del problema o della nuova funzionalità, che verrà chiusa quando tutte le versioni saranno aggiornate.
+Per facilitare la tracciatura delle correzioni/migliorie sulle varie versioni, potrà essere aperta una issue con la descrizione, tramite use case, del problema o della nuova funzionalità, che verrà chiusa quando tutte le versioni saranno aggiornate. È preferibile marcare l'issue con la label `help wanted` in modo da gestirle meglio. Il modello di issue è il seguente:
 
+``` [descrizione]
+
+ - [] v8: [riferimento alla PR con # seguito dal numero]
+ - [] v10: [come sopra]
+ - [] v11: [come sopra]
+ - [] v12: [come sopra]
+```
 ## Sottogruppi
 
 ### 8.0
