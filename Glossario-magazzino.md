@@ -10,6 +10,10 @@
 
       vettore
 
+- **delivery order**
+
+      ordine di consegna
+
 - **Inventory**
 
       magazzino
@@ -28,6 +32,10 @@
 
       pacco
 
+- **picking**
+
+      prelievo
+
 - **post inventory, to**
 
       registrare magazzino
@@ -42,3 +50,6 @@
 
       prenotare
 
+- **shipping order**
+
+      ordine di consegna
