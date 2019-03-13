@@ -14,6 +14,10 @@
 
       ordine di consegna
 
+- **incoterm**
+
+      termine di resa
+
 - **Inventory**
 
       magazzino
