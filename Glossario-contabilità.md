@@ -123,3 +123,7 @@ https://www.agenziaentrate.gov.it/wps/portal/english/glossary
 - **adjustment**
 
       compensazione
+
+- **incoterm**
+
+      termine di resa
