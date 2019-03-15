@@ -12,10 +12,10 @@ Per facilitare la tracciatura delle correzioni/migliorie sulle varie versioni, p
 ``` 
 [eventuale descrizione ulteriore al titolo]
 
- - [] v8: [riferimento alla PR con # seguito dal numero]
- - [] v10: [come sopra]
- - [] v11: [come sopra]
- - [] v12: [come sopra]
+ - [ ] v8: [riferimento alla PR con # seguito dal numero]
+ - [ ] v10: [come sopra]
+ - [ ] v11: [come sopra]
+ - [ ] v12: [come sopra]
 ```
 ## Sottogruppi
 
