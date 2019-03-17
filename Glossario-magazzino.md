@@ -56,4 +56,4 @@
 
 - **shipping order**
 
-      ordine di consegna
+      ordine di spedizione
