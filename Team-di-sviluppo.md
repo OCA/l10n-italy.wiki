@@ -19,34 +19,4 @@ Per facilitare la tracciatura delle correzioni/migliorie sulle varie versioni, p
 ```
 ## Sottogruppi
 
-### 8.0
-
- - Sergio Corato - [@sergiocorato](https://github.com/sergiocorato)
- - Andrea Cometa - [@scigghia](https://github.com/scigghia)
- - Francesco Apruzzese - [@OpenCode](https://github.com/OpenCode)
-
-### 9.0
-
-Non supportata
-
-### 10.0
-
- - Marco Calcagni - [@AS400it](https://github.com/AS400it)
- - Sergio Corato - [@sergiocorato](https://github.com/sergiocorato)
- - Lorenzo Battistini - [@eLBati](https://github.com/eLBati)
- - Nicola Malcontenti - [@hurrinico](https://github.com/hurrinico)
- - Andrea Cometa - [@scigghia](https://github.com/scigghia)
- - Francesco Apruzzese - [@OpenCode](https://github.com/OpenCode)
- - Alex Comba - [@tafaRU](https://github.com/tafaRU)
-
-### 11.0
-
- - Lara Baggio - [@labaggio](https://github.com/labaggio)
- - Davide Corio - [@dcorio](https://github.com/dcorio)
-
-### 12.0
-
- - Lorenzo Battistini - [@eLBati](https://github.com/eLBati)
- - Nicola Malcontenti - [@hurrinico](https://github.com/hurrinico)
- - Alex Comba - [@tafaRU](https://github.com/tafaRU)
- - Sergio Zanchetta - [@primes2h](https://github.com/primes2h)
+Vedi https://www.odoo-italia.org/contribuire/sviluppo
