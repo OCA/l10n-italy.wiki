@@ -1,7 +1,32 @@
 # Linee guida documentazione
 
+## Introduzione
+
 In questo documento viene illustrato in modo dettagliato il metodo, i passi ed alcuni suggerimenti per realizzare una valida documentazione.
 Vengono inoltre mostrati i formati usati per realizzare i documenti.
+
+## Regole generali
+
+1. _Scrivere in italiano_  
+   Usare le regole della lingua italiana ed evitare, quando possibile, i termini inglesi.
+
+1. _Scrivere in modo impersonale_  
+   Evitare espressioni come "installa l'applicazione", "copiate il codice"; utilizzare invece espressioni come "installare l'applicazione", "copiare il codice".
+
+1. _Less is more_  
+   Evitare periodi eccessivamente lunghi, è consigliato invece l'uso di elenchi puntati o numerati quando possibile. Questo permette di rendere chiari i passaggi da eseguire. Limitare inoltre al minimo indispensabile l'uso di immagini, col tempo dovranno essere aggiornate.
+
+1. _Sfruttare le guide esistenti_  
+   Se nella propria guida deve essere inserita una procedura presente in un'altra pagina, evitare di duplicarla. Inserire invece un link alla guida esistente.
+
+1. _Evitare il superfluo_  
+   La documentazione serve per spiegare aspetti più o meno complessi legati ad Odoo.
+   Sono guide che permettono di eseguire procedure spesso complicate, o di aiutare gli utenti alla risoluzione dei problemi. Non è necessario creare documenti per applicazioni già documentate o per procedure banali per le quali non servono spiegazioni.
+
+
+
+
+
 
 ## Metodo dettagliato
 
