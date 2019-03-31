@@ -83,26 +83,6 @@ In questo documento vengono illustrate le regole generali, il metodo di lavoro d
   Il documento definitivo viene pubblicato dal revisore in YYYYY
 
 
-### Suggerimenti
-
-- evidenziare i «Tasti»
-
-- evidenziare i valori, le [opzioni1 | opzioni2]
-
-- formato del testo: font, dimensioni titoli-capoversi-testi, elenchi puntati/numerati (elenchi, sequenze)
-
-- immagini: formati jpg | png, dimensioni, bordo, aree evidenziate, dati contenuti (privacy), nome cartella immagini RST
-
-??
-- sezioni predefinite (note, avvertimenti, suggerimenti)
-- coerenza
-- organizzata
-- concisa
-- comprensibile
-- esempio culinario di documentazione 
-??
-
-
 # Ruoli
 
 ## Coordinatori
