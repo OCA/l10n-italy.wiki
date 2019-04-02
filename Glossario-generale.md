@@ -26,6 +26,12 @@
 
     Se dalla stringa è chiaro il contesto anche solo _procedura_.
 
+- **salesperson**
+
+      addetto vendite
+
+
+
 ## Stringhe comuni
 
 - **Display Name**
