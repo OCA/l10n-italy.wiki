@@ -5,6 +5,8 @@
 
   * [Moduli aperti da tradurre](https://github.com/OCA/l10n-italy/wiki/Moduli-aperti-da-tradurre)  
 
+  * [Gestione traduzioni moduli OCA](https://github.com/OCA/l10n-italy/wiki/Gestione-traduzioni-moduli-OCA)
+
   * [Glossari](https://github.com/OCA/l10n-italy/wiki/Glossari)
     * [Generale](https://github.com/OCA/l10n-italy/wiki/Glossario-generale)  
     * [Contabilità](https://github.com/OCA/l10n-italy/wiki/Glossario-contabilit%C3%A0)
