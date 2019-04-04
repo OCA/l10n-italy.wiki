@@ -10,6 +10,10 @@
 
       vettore
 
+- **customer lead time**
+
+      tempo evasione cliente
+
 - **delivery order**
 
       ordine di consegna
