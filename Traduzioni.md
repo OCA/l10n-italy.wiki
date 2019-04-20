@@ -10,46 +10,6 @@ Vedi
 
 https://www.odoo-italia.org/contribuire/traduzioni/partecipare
 
-## Regole preliminari e prerequisiti 
-
-È importante che la qualità delle traduzioni sia alta.
-
-I prerequisiti di base necessari per poter procedere con la traduzioni sono:
-
-- Buona conoscenza dell'inglese
-- Buona conoscenza dell'italiano
-- Buona conoscenza della materia
-- Buona conoscenza delle [linee guida](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#linee-guida)
-- Lettura e comprensione [del metodo di lavoro](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#metodo-di-lavoro)
-
-## Metodo di lavoro
-
-1) Scegli un modulo semplice con poche stringhe e poco tradotto consultando [questo elenco](https://github.com/OCA/l10n-italy/wiki/Moduli-aperti-da-tradurre) per i moduli Odoo e [questo](https://github.com/OCA/l10n-italy/wiki/Gestione-traduzioni-moduli-OCA) per i moduli OCA.
-2) Trova un modulo senza traduttore
-2) Fai richiesta di affidamento in mailing list indicando nell'oggetto il nome del modulo e la versione
-   `[Traduzione] <nome_modulo> <10.0 / 11.0 / 12.0 >`  
-   Ricordati di fornire il collegamento URL Transifex/Weblate al modulo.
-3) Una volta ricevuta conferma, inizia a tradurre seguendo le [linee guida](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#linee-guida).
-
-Le traduzioni vanno eseguite direttamente su Transifex e su Weblate, non scaricare e tradurre il file offline.
-
-Se inizi a tradurre un modulo non presente nell'elenco, scrivi comunque in mailing list in modo che sia possibile tenere traccia di chi sta traducendo cosa. 
-
-### Revisioni
-
-Per garantire qualità è necessario far controllare le proprie traduzioni da tutto il gruppo di traduzione: 
-
-1) Una volta tradotto il modulo, avvisa in mailing list indicando il nome del modulo e la versione nell'oggetto 
-   `[Revisione] <nome_modulo> <10.0 / 11.0 / 12.0 >`  
-   Ricordati di fornire il collegamento Transifex/weblate al modulo stesso. 
-2) Attendi la revisione in ML da parte degli altri e partecipa alla discussione, nel caso utilizza le correzioni riportate. La cosa sempre importante è comunicare e giustificare le proprie scelte.
-
-Sarà cura di un revisore marcare le stringhe come revisionate in Transifex o togliere la spunta a "Richiedi revisione" in Weblate.
-
-Alla revisione delle traduzioni possono partecipare anche traduttori non ancora approvati. È un buon metodo per verificare la propria conoscenza delle regole adottate.
-
-Le eventuali osservazioni ed errori devono essere riportate in mailing list seguendo la relativa discussione. 
-
 ***
 
 ## Linee guida
