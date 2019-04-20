@@ -125,5 +125,3 @@ Vedi
 
 https://www.odoo-italia.org/contribuire/traduzioni/strumenti
 
-
-Vedi https://www.odoo-italia.org/contribuire/traduzioni
