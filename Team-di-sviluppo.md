@@ -12,3 +12,4 @@ Per facilitare la tracciatura delle correzioni/migliorie sulle varie versioni, a
  - [ ] v12: [come sopra]
 ```
 
+Per maggiori informazioni sul team sviluppo: https://www.odoo-italia.org/contribuire/sviluppo
