@@ -5,7 +5,6 @@ https://www.agenziaentrate.gov.it/wps/portal/english/glossary
 
 ***
 
-
 - **invoice**
 
       fattura
@@ -25,6 +24,14 @@ https://www.agenziaentrate.gov.it/wps/portal/english/glossary
       estratto conto bancario, rendiconto bancario
 
     Usare la seconda se lo spazio di visualizzazione è limitato. Una volta scelta, la traduzione deve essere uniforme all'interno di tutto il modulo.
+
+- **general journal**
+
+      libro giornale
+
+- **general ledger**
+
+      libro mastro
 
 - **post, to**
 
