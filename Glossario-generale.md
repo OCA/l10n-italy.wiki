@@ -8,6 +8,12 @@
 
       panoramica
 
+- **tag**
+
+      etichetta, tag
+
+    Invariato solo se il contesto è relativo ai "social network"
+
 - **follower**
 
       follower
