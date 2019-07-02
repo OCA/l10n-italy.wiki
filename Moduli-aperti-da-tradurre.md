@@ -58,6 +58,7 @@ dove:
 | sale_timesheet                |      |      |      |            |
 | sales_team                    |      |      |      |            |
 | sms                           | N.D. |      |      |            |
+| stock                         |      | sc   |      | Stefano C. |
 | stock_account                 |      |      |      |            |
 | stock_landed_costs            |      |      |      |            |
 | stock_picking_batch           | N.D. |      |      |            |
