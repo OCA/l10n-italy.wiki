@@ -33,6 +33,11 @@ dove:
 | base_import                   |      |      |      |            |
 | base_import_module            |      |      |      |            |
 | base_sparse_field             | N.D. |      |      |            |
+| calendar                      | N.D. | S.Z. | S.Z. | Sergio Z.  |
+| crm                           |      | S.Z. | S.Z. | Sergio Z.  |
+| crm_project                   |      | S.Z. | S.Z. | Sergio Z.  |
+| crm_reveal                    |      | S.Z. | S.Z. | Sergio Z.  |
+| website_crm_partner_assign    |      | S.Z. | S.Z. | Sergio Z.  |
 | google_calendar               |      |      |      |            |
 | google_drive                  |      |      |      |            |
 | hr_attendance                 |      |      |      |            |
@@ -50,7 +55,7 @@ dove:
 | rating_project                |      |      | N.D. |            |
 | report_intrastat              |      |      | N.D. |            |
 | resource                      |      |      |      |            |
-| sale_crm                      |      |      |      |            |
+| sale_crm                      |      | S.Z. | S.Z. | Sergio Z.  |
 | sale_management               | N.D. |      |      |            |
 | sale_order_dates              |      |      | N.D. |            |
 | sale_payment                  | N.D. |      | N.D. |            |
