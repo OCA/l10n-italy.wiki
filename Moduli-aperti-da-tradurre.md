@@ -42,10 +42,10 @@ dove:
 | google_drive                  |      |      |      |            |
 | hr_attendance                 |      |      |      |            |
 | hr_contract                   |      |      |      |            |
-| link_tracker                  |      |      |      |            |
+| link_tracker                  |      |      | S.Z. | Sergio Z.  |
 | membership                    |      | SC   |      | Stefano C. |
 | mrp_byproduct                 |      |      |      |            |
-| note                          |      |      |      |            |
+| note                          |      |      | S.Z. | Sergio Z.  |
 | pad                           |      |      |      |            |
 | portal                        |      |      |      |            |
 | pos_mercury                   |      |      |      |            |
