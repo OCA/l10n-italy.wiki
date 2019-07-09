@@ -42,6 +42,7 @@ dove:
 | google_drive                  |      |      |      |            |
 | hr_attendance                 |      |      |      |            |
 | hr_contract                   |      |      |      |            |
+| hr_expense                    |      |      | S.Z. | Sergio Z.  |
 | link_tracker                  |      |      | S.Z. | Sergio Z.  |
 | membership                    |      | SC   |      | Stefano C. |
 | mrp_byproduct                 |      |      |      |            |
