@@ -36,6 +36,9 @@
 
       addetto vendite
 
+- **breadcrumb**
+
+      percorso di navigazione
 
 
 ## Stringhe comuni
