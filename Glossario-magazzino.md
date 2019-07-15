@@ -58,6 +58,10 @@
 
       corriere
 
+- **quant**
+
+      quantitativo
+
 - **reserve, to**
 
       prenotare
