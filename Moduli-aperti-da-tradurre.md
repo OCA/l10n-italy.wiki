@@ -48,11 +48,12 @@ dove:
 | mrp_byproduct                 |      |      |      |            |
 | note                          |      |      | S.Z. | Sergio Z.  |
 | pad                           |      |      |      |            |
-| portal                        |      |      |      |            |
+| portal                        |      |      | S.Z. | Sergio Z.  |
 | pos_mercury                   |      |      |      |            |
 | product_expiry                |      |      |      |            |
 | product_margin                |      |      |      |            |
-| rating                        |      |      |      |            |
+| project                       |      |      | S.Z. | Sergio Z.  |
+| rating                        |      |      | S.Z. | Sergio Z.  |
 | rating_project                |      |      | N.D. |            |
 | report_intrastat              |      |      | N.D. |            |
 | resource                      |      |      |      |            |
