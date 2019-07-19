@@ -95,6 +95,11 @@ https://www.agenziaentrate.gov.it/wps/portal/english/glossary
 
     Es. _invoice line_ è _riga fattura_.
 
+- **trial balance**
+
+      bilancio di verifica
+
+
 - **balance sheet**
 
       stato patrimoniale
