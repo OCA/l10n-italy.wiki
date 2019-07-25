@@ -1,7 +1,10 @@
 ## Introduzione
-In questa pagina sono presenti alcuni moduli **aperti** con numero di stringhe contenuto (al massimo un centinaio).  
+In questa pagina sono presenti due tabelle che contengonono rispettivamente i moduli delle applicazioni e della documentazione ufficiale Odoo.
 
-Sono disponibili per chi vuole iniziare a tradurre, devono essere presi in carico usando il [metodo di lavoro](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#metodo-di-lavoro) adottato.  
+## Moduli applicazioni Odoo
+
+I moduli indicati con un asterisco **\*** contengono un numero di stringhe contenuto (al massimo un centinaio). Sono utili per vuole iniziare a dare una mano con le traduzione e non sa da dove partire.
+Devono essere presi in carico usando il [metodo di lavoro](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#metodo-di-lavoro) adottato.  
 È necessario rivedere tutte le stringhe già tradotte presenti (secondo i criteri e le [linee guida](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#linee-guida) adottate) e tradurre le mancanti.  
 
 Il collegamento diretto alle traduzioni dei vari moduli è questo:
@@ -11,94 +14,94 @@ Il collegamento diretto alle traduzioni dei vari moduli è questo:
 dove:  
 
 `<versione-odoo> = odoo-10, odoo-11, odoo-12`  
-`<nome-modulo> = account_bank_statement_import, account_budget ecc.`
+`<nome-modulo> = account_bank_statement_import, account_budget ecc.`   
 
 
 
-## Moduli disponibili
 
-| Nome modulo                   | 10.0 | 11.0 | 12.0 | Traduttore | Note varie
-| ----------------------------- | ---- | ---- | ---- | ---------- | ----------
-| account_bank_statement_import |      |      |      |            |
-| account_budget                |      |      | N.D. |            |
-| account_check_printing        |      |      |      |            |
-| account_test                  |      |      |      |            |
-| account_voucher               |      |      |      |            |
-| auth_ldap                     |      |      |      |            |
-| auth_oauth                    |      |      |      |            |
-| auth_signup                   |      |      |      |            |
-| barcodes                      |      | SC   |      | Stefano C. |
-| base_automation               | N.D. |      |      |            |
-| base_gengo                    |      | SC   |      | Stefano C. |
-| base_import                   |      |      |      |            |
-| base_import_module            |      |      |      |            |
-| base_sparse_field             | N.D. |      |      |            |
-| calendar                      | N.D. | S.Z. | S.Z. | Sergio Z.  |
-| crm                           |      | S.Z. | S.Z. | Sergio Z.  |
-| crm_project                   |      | S.Z. | S.Z. | Sergio Z.  |
-| crm_reveal                    |      | S.Z. | S.Z. | Sergio Z.  |
-| website_crm_partner_assign    |      | S.Z. | S.Z. | Sergio Z.  |
-| google_calendar               |      |      |      |            |
-| google_drive                  |      |      |      |            |
-| hr_attendance                 |      |      |      |            |
-| hr_contract                   |      |      |      |            |
-| hr_expense                    |      |      | S.Z. | Sergio Z.  |
-| link_tracker                  |      |      | S.Z. | Sergio Z.  |
-| membership                    |      | SC   |      | Stefano C. |
-| mrp_byproduct                 |      |      |      |            |
-| note                          |      |      | S.Z. | Sergio Z.  |
-| pad                           |      |      |      |            |
-| portal                        |      |      | S.Z. | Sergio Z.  |
-| pos_mercury                   |      |      |      |            |
-| product_expiry                |      |      |      |            |
-| product_margin                |      |      |      |            |
-| project                       |      |      | S.Z. | Sergio Z.  |
-| rating                        |      |      | S.Z. | Sergio Z.  |
-| rating_project                |      |      | N.D. |            |
-| report_intrastat              |      |      | N.D. |            |
-| resource                      |      |      |      |            |
-| sale_crm                      |      | S.Z. | S.Z. | Sergio Z.  |
-| sale_management               | N.D. |      |      |            |
-| sale_order_dates              |      |      | N.D. |            |
-| sale_payment                  | N.D. |      | N.D. |            |
-| sale_stock                    |      |      |      |            |
-| sale_timesheet                |      |      |      |            |
-| sales_team                    |      |      |      |            |
-| sms                           | N.D. |      |      |            |
-| stock                         |      | sc   |      | Stefano C. |
-| stock_account                 |      |      |      |            |
-| stock_landed_costs            |      |      |      |            |
-| stock_picking_batch           | N.D. |      |      |            |
-| theme_bootswatch              |      |      | N.D. |            |
-| theme_default                 |      |      |      |            |
-| utm                           |      |      |      |            |
-| web_planner                   |      |      | N.D. |            |
-| web_tour                      |      |      |      |            |
-| website_crm                   |      |      |      |            |
-| website_customer              |      |      |      |            |
-| website_event                 |      |  SC  |      | Stefano C. |
-| website_event_questions       |      |  SC  |      | Stefano C. |
-| website_event_sale            |      |  SC  |      | Stefano C. |
-| website_form                  |      |  SC  |      | Stefano C. |
-| website_gengo                 |      |  SC  |      | Stefano C. |
-| website_hr_recruitment        |      |  SC  |      | Stefano C. |
-| website_links                 |      |  SC  |      | Stefano C. |
-| website_livechat              |      |      |      |            |
-| website_mail                  |      |      |      |            |
-| website_mail_channel          |      |      |      |            |
-| website_mass_mailing          |      |      |      |            |
-| website_membership            |      |      |      |            |
-| website_partner               |      |      |      |            |
-| website_rating                | N.D. |      |      |            |
-| website_rating_project        | N.D. |      | N.D. |            |
-| website_sale_comparison       | N.D. |      |      |            |
-| website_sale_delivery         |      |      |      |            |
-| website_sale_digital          |      |      |      |            |
-| website_sale_options          |      |      | N.D. |            |
-| website_sale_stock            |      |      |      |            |
-| website_sale_wishlist         | N.D. |      |      |            |
-| website_theme_install         |      |      |      |            |
-| website_twitter               |      |      |      |            |
+
+| Nome modulo                   | 10.0 |     11.0     |     12.0     | Note varie
+| ----------------------------- | ---- | ------------ | ------------ | ----------
+| account_bank_statement_import |      |              |              | *
+| account_budget                |      |              |      N.D.    | *
+| account_check_printing        |      |              |              | *
+| account_test                  |      |              |              | *
+| account_voucher               |      |              |              | *
+| auth_ldap                     |      |              |              | *
+| auth_oauth                    |      |              |              | *
+| auth_signup                   |      |              |              | *
+| barcodes                      |      | Stefano C.   |              |
+| base_automation               | N.D. |              |              | *
+| base_gengo                    |      | Stefano C.   |              |
+| base_import                   |      |              |              | *
+| base_import_module            |      |              |              | *
+| base_sparse_field             | N.D. |              |              | *
+| calendar                      | N.D. | Sergio Z.    | Sergio Z.    |
+| crm                           |      | Sergio Z.    | Sergio Z.    |
+| crm_project                   |      | Sergio Z.    | Sergio Z.    |
+| crm_reveal                    |      | Sergio Z.    | Sergio Z.    |
+| website_crm_partner_assign    |      | Sergio Z.    | Sergio Z.    |
+| google_calendar               |      |              |              | *
+| google_drive                  |      |              |              | *
+| hr_attendance                 |      |              |              | *
+| hr_contract                   |      |              |              | *
+| hr_expense                    |      |              | Sergio Z.    |
+| link_tracker                  |      |              | Sergio Z.    |
+| membership                    |      | Stefano C.   |              |
+| mrp_byproduct                 |      |              |              | *
+| note                          |      |              | Sergio Z.    |
+| pad                           |      |              |              | *
+| portal                        |      |              | Sergio Z.    |
+| pos_mercury                   |      |              |              | *
+| product_expiry                |      |              |              | *
+| product_margin                |      |              |              | *
+| project                       |      |              | Sergio Z.    |
+| rating                        |      |              | Sergio Z.    |
+| rating_project                |      |              |      N.D.    | *
+| report_intrastat              |      |              |      N.D.    | *
+| resource                      |      |              |              | *
+| sale_crm                      |      | Sergio Z.    | Sergio Z.    |
+| sale_management               | N.D. |              |              | *
+| sale_order_dates              |      |              |     N.D.     | *
+| sale_payment                  | N.D. |              |     N.D.     | *
+| sale_stock                    |      |              |              | *
+| sale_timesheet                |      |              |              | *
+| sales_team                    |      |              | Sergio Z.    | 
+| sms                           | N.D. |              |              | *
+| stock                         |      | Stefano C.   |              |
+| stock_account                 |      |              |              | *
+| stock_landed_costs            |      |              |              | *
+| stock_picking_batch           | N.D. |              |              | *
+| theme_bootswatch              |      |              |     N.D.     | *
+| theme_default                 |      |              |              | *
+| utm                           |      |              | Sergio Z.    |
+| web_planner                   |      |              |     N.D.     | *
+| web_tour                      |      |              | Sergio Z.    |
+| website_crm                   |      |              | Sergio Z.    |
+| website_customer              |      |              | Sergio Z.    |
+| website_event                 |      |  Stefano C.  |              |
+| website_event_questions       |      |  Stefano C.  |              |
+| website_event_sale            |      |  Stefano C.  |              |
+| website_form                  |      |  Stefano C.  |              |
+| website_gengo                 |      |  Stefano C.  |              |
+| website_hr_recruitment        |      |  Stefano C.  |              |
+| website_links                 |      |  Stefano C.  |              |
+| website_livechat              |      |              |              | *
+| website_mail                  |      |              | Sergio Z.    | 
+| website_mail_channel          |      |              | Sergio Z.    |
+| website_mass_mailing          |      |              | Sergio Z.    |
+| website_membership            |      |              | Sergio Z.    |
+| website_partner               |      |              |              | *
+| website_rating                | N.D. |              |              | *
+| website_rating_project        | N.D. |              |     N.D.     | *
+| website_sale_comparison       | N.D. |              |              | *
+| website_sale_delivery         |      |              |              | *
+| website_sale_digital          |      |              |              | *
+| website_sale_options          |      |              |     N.D.     | *
+| website_sale_stock            |      |              |              | *
+| website_sale_wishlist         | N.D. |              |              | *
+| website_theme_install         |      |              |              | *
+| website_twitter               |      |              |              | *
 
 
 
