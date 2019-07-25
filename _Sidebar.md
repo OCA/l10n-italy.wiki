@@ -3,7 +3,7 @@
 
   * [Gestione delle traduzioni](https://github.com/OCA/l10n-italy/wiki/Traduzioni)  
 
-  * [Moduli aperti da tradurre](https://github.com/OCA/l10n-italy/wiki/Moduli-da-tradurre)  
+  * [Moduli da tradurre](https://github.com/OCA/l10n-italy/wiki/Moduli-da-tradurre)  
 
   * [Gestione traduzioni moduli OCA](https://github.com/OCA/l10n-italy/wiki/Gestione-traduzioni-moduli-OCA)
 
