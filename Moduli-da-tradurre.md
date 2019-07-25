@@ -3,7 +3,7 @@ In questa pagina sono presenti due tabelle che contengonono rispettivamente i mo
 
 ## Moduli applicazioni Odoo
 
-I moduli indicati con un asterisco **\*** contengono un numero di stringhe contenuto (al massimo un centinaio). Sono utili per vuole iniziare a dare una mano con le traduzione e non sa da dove partire.
+I moduli indicati con un asterisco **\*** hanno un numero di stringhe contenuto (al massimo un centinaio). Sono utili per vuole iniziare a dare una mano con le traduzione e non sa da dove partire.
 Devono essere presi in carico usando il [metodo di lavoro](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#metodo-di-lavoro) adottato.  
 È necessario rivedere tutte le stringhe già tradotte presenti (secondo i criteri e le [linee guida](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#linee-guida) adottate) e tradurre le mancanti. 
 
