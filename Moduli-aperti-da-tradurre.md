@@ -17,8 +17,7 @@ dove:
 `<nome-modulo> = account_bank_statement_import, account_budget ecc.`   
 
 
-
-
+  N.D. = Non disponibile
 
 | Nome modulo                   | 10.0 |     11.0     |     12.0     | Note varie
 | ----------------------------- | ---- | ------------ | ------------ | ----------
