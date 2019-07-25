@@ -74,7 +74,7 @@ dove:
 | sales_team                    |      |              | Sergio Z.    | 
 | sms                           | N.D. |              |              | *
 | stock                         |      | Stefano C.   |              |
-| stock_account                 |      |              |              | *
+| stock_account                 |      | Stefano C.   |              | *
 | stock_landed_costs            |      |              |              | *
 | stock_picking_batch           | N.D. |              |              | *
 | theme_bootswatch              |      |              |     N.D.     | *
