@@ -23,7 +23,7 @@ dove:
 
 `N.D. = Non disponibile`
 
-`* = Moduli con poche stringhe, per chi vuole iniziare`
+`* = Moduli con poche stringhe, per chi vuole iniziare a contribuire`
 
 | Nome modulo                   | 10.0 |     11.0     |     12.0     | Note varie
 | ----------------------------- | ---- | ------------ | ------------ | ----------
