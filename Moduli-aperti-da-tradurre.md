@@ -17,7 +17,11 @@ dove:
 `<nome-modulo> = account_bank_statement_import, account_budget ecc.`   
 
 
-  N.D. = Non disponibile
+### Legenda
+
+`N.D. = Non disponibile`
+
+`* = Moduli con poche stringhe, per chi vuole iniziare`
 
 | Nome modulo                   | 10.0 |     11.0     |     12.0     | Note varie
 | ----------------------------- | ---- | ------------ | ------------ | ----------
@@ -106,6 +110,14 @@ dove:
 
 ## Moduli documentazione ufficiale Odoo
 
+### Legenda
+
+`N.D. = Non disponibile`
+
+`EE   = Enterprise`
+
+`+   = Moduli dell'applicazione revisionati, pronto per la traduzione`
+
 | Nome modulo                  |    10.0     | 11.0 | 12.0 | Note varie
 | ---------------------------- | ----------- | ---- | ---- | ---------- 
 | accounting                   |             |      |      | +
@@ -116,14 +128,14 @@ dove:
 | expense                      |             |      | N.D. | + (12.0)
 | general                      |             |      |      | +           
 | getting_started              |             |      |      | +          
-| helpdesk                     |     N.D.    |      | EE   |  
+| helpdesk                     |     N.D.    | EE   | EE   |  
 | index                        |             |      |      | +        
 | inventory                    |             |      |      |            
 | iot                          |     N.D.    | N.D. | EE   |  
 | legal                        |             |      | N.D. |            
 | livechat                     |     N.D.    |      |      |            
 | manufacturing                |             |      |      |            
-| mobile                       |     N.D.    |      |      | EE 
+| mobile                       |     N.D.    | EE   | EE   | 
 | odoo_sh                      |     N.D.    | EE   | N.D. | 
 | point_of_sale                |             |      |      | +
 | portal                       |     N.D.    |      |      |  
