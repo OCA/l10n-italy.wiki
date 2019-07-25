@@ -100,6 +100,44 @@ dove:
 | website_theme_install         |      |      |      |            |
 | website_twitter               |      |      |      |            |
 
+
+
+## Moduli documentazione ufficiale Odoo
+
+| Nome modulo                  |    10.0     | 11.0 | 12.0 | Note varie
+| ---------------------------- | ----------- | ---- | ---- | ---------- |
+| accounting                   |             |      |      |            |
+| applications                 |             |      |      |            |
+| business                     |             |      | N.D  |            |
+| crm                          |             |      |      |            |
+| db_management                |             |      |      |            |
+| discuss                      |             |      |      |            |
+| ecommerce                    |             |      |      |            |
+| expense                      |             |      | N.D. |            |
+| expenses                     |             |      |      |            |
+| general                      |             |      |      |            |
+| getting_started              |             |      |      |            |
+| helpdesk                     |     N.D.    |      |      | Enterprise |
+| index                        |             |      |      |            |
+| inventory                    |             |      |      |            |
+| iot                          |     N.D.    | N.D. |      | Enterprise |
+| legal                        |             |      | N.D. |            |
+| livechat                     |     N.D.    |      |      |            |
+| manufacturing                |             |      |      |            |
+| mobile                       |     N.D.    |      |      | Enterprise |
+| odoo_sh                      |     N.D.    |      | N.D. | Enterprise |
+| point_of_sale                |             |      |      |            |
+| portal                       |     N.D.    |      |      |            |
+| practical                    |             |      |      |            |
+| project                      |             |      |      |            |
+| purchase                     |             |      |      |            |
+| recruitment                  |             |      |      |            |
+| sales                        |             |      |      |            |
+| website                      |             |      |      |            |
+
+
+
+
 <!--
 
 | Nome modulo                   | 10.0                                                                                      | OK        | 11.0                                                                                      | OK        | 12.0                                                                                      | OK        | Traduttore|  Note varie
