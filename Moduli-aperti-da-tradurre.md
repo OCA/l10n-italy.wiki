@@ -5,8 +5,10 @@ In questa pagina sono presenti due tabelle che contengonono rispettivamente i mo
 
 I moduli indicati con un asterisco **\*** contengono un numero di stringhe contenuto (al massimo un centinaio). Sono utili per vuole iniziare a dare una mano con le traduzione e non sa da dove partire.
 Devono essere presi in carico usando il [metodo di lavoro](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#metodo-di-lavoro) adottato.  
-È necessario rivedere tutte le stringhe già tradotte presenti (secondo i criteri e le [linee guida](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#linee-guida) adottate) e tradurre le mancanti.  
+È necessario rivedere tutte le stringhe già tradotte presenti (secondo i criteri e le [linee guida](https://github.com/OCA/l10n-italy/wiki/Traduzioni/#linee-guida) adottate) e tradurre le mancanti. 
 
+
+ 
 Il collegamento diretto alle traduzioni dei vari moduli è questo:
 
 `https://www.transifex.com/odoo/<versione-modulo>/translate/#it/<nome-modulo>`  
@@ -110,13 +112,21 @@ dove:
 
 ## Moduli documentazione ufficiale Odoo
 
+Questi sono i moduli relativi alla documentazione utente di Odoo, visibile ai seguenti indirizzi [v.10.0](https://www.odoo.com/documentation/user/10.0/) - [v.11.0](https://www.odoo.com/documentation/user/11.0/) - [v.12.0](https://www.odoo.com/documentation/user/12.0/)
+
+Per garantire la qualità ed evitare lavoro inutile, è necessario che i moduli delle applicazioni a cui si riferisce la documentazione siano stati già revisionati.
+In questo modo viene assicurata una stabilizzazione del contesto e della terminologia adottata, che permette quindi di ottenere una documentazione coerente, uniforme e di qualità.
+
+Il **+** a fianco del modulo di documentazione indica che le relative applicazioni risultano in buona parte già revisionate e si può quindi procedere con la richiesta di affidamento.  
+
+
 ### Legenda
 
 `N.D. = Non disponibile`
 
 `EE   = Enterprise`
 
-`+   = Moduli dell'applicazione revisionati, pronto per la traduzione`
+`+   = Moduli dell'applicazione revisionati, pronti per la traduzione`
 
 | Nome modulo                  |    10.0     | 11.0 | 12.0 | Note varie
 | ---------------------------- | ----------- | ---- | ---- | ---------- 
