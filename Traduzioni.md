@@ -52,18 +52,16 @@ https://www.odoo-italia.org/contribuire/traduzioni/partecipare
 
 ### Glossari Odoo
 
-+ **Glossari dei moduli Odoo/OCA**
++ **Glossario generale Odoo/OCA**
+
+    In questa [pagina](https://github.com/OCA/l10n-italy/wiki/Glossario-generale) sono presenti le
+    traduzioni delle stringhe di uso comune presenti nella maggior parte dei moduli Odoo. Sono un
+    punto di riferimento per mantenere uniformità all'interno nei moduli.  
+
++ **Glossari specifici dei moduli Odoo/OCA**
 
     [Glossari](https://github.com/OCA/l10n-italy/wiki/Glossari) Odoo suddivisi per aree di competenza.  
     Nelle tabelle sono indicati i moduli Odoo/OCA che ne fanno parte.
-
-### Traduzioni di riferimento
-
-+ **[Traduzioni di riferimento Odoo/OCA](https://github.com/OCA/l10n-italy/wiki/Traduzioni-di-riferimento)**
-
-    In questa pagina sono indicate le traduzioni delle stringhe di uso comune presenti nella maggior  
-    parte dei moduli Odoo. Sono il punto di riferimento per mantenere uniformità di traduzione nei  
-    moduli. 
 
 
 **Nota bene**
