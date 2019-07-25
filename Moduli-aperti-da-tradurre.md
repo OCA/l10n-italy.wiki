@@ -107,35 +107,31 @@ dove:
 ## Moduli documentazione ufficiale Odoo
 
 | Nome modulo                  |    10.0     | 11.0 | 12.0 | Note varie
-| ---------------------------- | ----------- | ---- | ---- | ---------- |
-| accounting                   |             |      |      |            |
-| applications                 |             |      |      |            |
-| business                     |             |      | N.D  |            |
-| crm                          |             |      |      |            |
-| db_management                |             |      |      |            |
-| discuss                      |             |      |      |            |
-| ecommerce                    |             |      |      |            |
-| expense                      |             |      | N.D. |            |
-| expenses                     |             |      |      |            |
-| general                      |             |      |      |            |
-| getting_started              |             |      |      |            |
-| helpdesk                     |     N.D.    |      |      | Enterprise |
-| index                        |             |      |      |            |
-| inventory                    |             |      |      |            |
-| iot                          |     N.D.    | N.D. |      | Enterprise |
-| legal                        |             |      | N.D. |            |
-| livechat                     |     N.D.    |      |      |            |
-| manufacturing                |             |      |      |            |
-| mobile                       |     N.D.    |      |      | Enterprise |
-| odoo_sh                      |     N.D.    |      | N.D. | Enterprise |
-| point_of_sale                |             |      |      |            |
-| portal                       |     N.D.    |      |      |            |
-| practical                    |             |      |      |            |
-| project                      |             |      |      |            |
-| purchase                     |             |      |      |            |
-| recruitment                  |             |      |      |            |
-| sales                        |             |      |      |            |
-| website                      |             |      |      |            |
+| ---------------------------- | ----------- | ---- | ---- | ---------- 
+| accounting                   |             |      |      | +
+| crm                          |             |      |      | + (12.0)          
+| db_management                |             |      |      | +           
+| discuss                      |             |      |      |            
+| ecommerce                    |             |      |      |            
+| expense                      |             |      | N.D. | + (12.0)
+| general                      |             |      |      | +           
+| getting_started              |             |      |      | +          
+| helpdesk                     |     N.D.    |      | EE   |  
+| index                        |             |      |      | +        
+| inventory                    |             |      |      |            
+| iot                          |     N.D.    | N.D. | EE   |  
+| legal                        |             |      | N.D. |            
+| livechat                     |     N.D.    |      |      |            
+| manufacturing                |             |      |      |            
+| mobile                       |     N.D.    |      |      | EE 
+| odoo_sh                      |     N.D.    | EE   | N.D. | 
+| point_of_sale                |             |      |      | +
+| portal                       |     N.D.    |      |      |  
+| project                      |             |      |      |  
+| purchase                     |             |      |      | 
+| recruitment                  |             |      |      | 
+| sales                        |             |      |      | 
+| website                      |             |      |      | 
 
 
 
@@ -222,3 +218,5 @@ dove:
 | website_twitter               | [10.0](https://www.transifex.com/odoo/odoo-10/translate/#it/website_twitter)              |           | [11.0](https://www.transifex.com/odoo/11/translate/#it/website_twitter)                   |           | [12.0](https://www.transifex.com/odoo/12/translate/#it/website_twitter)                   |           | | 
 
 -->
+
+***
