@@ -76,7 +76,7 @@ dove:
 | stock                         |      | Stefano C.   |              |
 | stock_account                 |      | Stefano C.   |              | *
 | stock_landed_costs            |      | Stefano C.   |              | *
-| stock_picking_batch           | N.D. |              |              | *
+| stock_picking_batch           | N.D. | Stefano C.   |              | *
 | theme_bootswatch              |      |              |     N.D.     | *
 | theme_default                 |      |              |              | *
 | utm                           |      |              | Sergio Z.    |
