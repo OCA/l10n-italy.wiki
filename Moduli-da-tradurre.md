@@ -75,7 +75,7 @@ dove:
 | sms                           | N.D. |              |              | *
 | stock                         |      | Stefano C.   |              |
 | stock_account                 |      | Stefano C.   |              | *
-| stock_landed_costs            |      |              |              | *
+| stock_landed_costs            |      | Stefano C.   |              | *
 | stock_picking_batch           | N.D. |              |              | *
 | theme_bootswatch              |      |              |     N.D.     | *
 | theme_default                 |      |              |              | *
