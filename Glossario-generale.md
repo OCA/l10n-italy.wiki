@@ -40,6 +40,29 @@
 
       percorso di navigazione
 
+- **tab**
+
+      scheda
+
+- **list view**
+
+      vista elenco
+
+- **kanban view**
+
+      vista kanban
+
+- **form view**
+
+      vista modulo
+
+- **calendar view**
+
+      vista calendario
+
+- **pivot view**
+
+      vista pivot
 
 ## Stringhe comuni
 
