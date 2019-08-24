@@ -99,12 +99,13 @@ dove:
 | website_partner               |      |              |              | *
 | website_rating                | N.D. |              |              | *
 | website_rating_project        | N.D. |              |     N.D.     | *
-| website_sale_comparison       | N.D. |              |              | *
-| website_sale_delivery         |      |              |              | *
-| website_sale_digital          |      |              |              | *
+| website_sale                  |      |              | Sergio Z.    | 
+| website_sale_comparison       | N.D. |              | Sergio Z.    | 
+| website_sale_delivery         |      |              | Sergio Z.    | 
+| website_sale_digital          |      |              | Sergio Z.    | 
 | website_sale_options          |      |              |     N.D.     | *
-| website_sale_stock            |      |              |              | *
-| website_sale_wishlist         | N.D. |              |              | *
+| website_sale_stock            |      |              | Sergio Z.    | 
+| website_sale_wishlist         | N.D. |              | Sergio Z.    | 
 | website_theme_install         |      |              |              | *
 | website_twitter               |      |              |              | *
 
