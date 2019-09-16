@@ -47,8 +47,16 @@ In questo glossario sono riportati i termini utilizzati dall'Agenzia delle Dogan
 
     Utilizzare _merce/i_ in un contesto generico, _beni_ se i termini si riferiscono specificatamente alla compilazione delle dichiarazioni/elenchi Intrastat.
 
-- **Amount**
+- **amount**
 
       importo, ammontare
 
     Utilizzare _importo_ in un contesto generico, _ammontare_ se i termini si riferiscono specificatamente alla compilazione delle dichiarazioni/elenchi Intrastat.
+
+- **VAT code**
+
+      codice IVA
+
+- **VAT number**
+
+      partita IVA
