@@ -1,4 +1,4 @@
-_In questo glossario sono riportati i termini utilizzati dall'Agenzia delle Dogane per la compilazione delle dichiarazioni Intrastat._
+In questo glossario sono riportati i termini utilizzati dall'Agenzia delle Dogane per la compilazione delle dichiarazioni Intrastat.
 
 
 - **country**
