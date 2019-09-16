@@ -11,6 +11,7 @@
     * [Generale](https://github.com/OCA/l10n-italy/wiki/Glossario-generale)  
     * [Contabilità](https://github.com/OCA/l10n-italy/wiki/Glossario-contabilit%C3%A0)
     * [Magazzino / Logistica](https://github.com/OCA/l10n-italy/wiki/Glossario-magazzino)
+    * [Intrastat](https://github.com/OCA/l10n-italy/wiki/Glossario-Intrastat)
     * [Risorse umane](https://github.com/OCA/l10n-italy/wiki/Glossario-risorse-umane)
     * [Progetti](https://github.com/OCA/l10n-italy/wiki/Glossario-progetti)
 
