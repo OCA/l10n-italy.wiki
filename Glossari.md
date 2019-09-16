@@ -29,6 +29,14 @@
   | _delivery_        | _\*\_delivery_                 |
 
 ***
+
+* [Intrastat](https://github.com/OCA/l10n-italy/wiki/Glossario-Intrastat)
+
+  | Modulo principale  | Moduli OCA collegati                             |
+  | ------------------ | ------------------------------------------------ |
+  | _report_intrastat_ | _l10n_it_intrastat_ , _l10n_it_intrastat_report_ |
+
+***
   
 * [Risorse umane](https://github.com/OCA/l10n-italy/wiki/Glossario-risorse-umane)
 
