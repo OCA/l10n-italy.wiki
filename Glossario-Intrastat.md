@@ -1,10 +1,13 @@
-- **Country**
+_In questo glossario sono riportati i termini utilizzati dall'Agenzia delle Dogane per la compilazione delle dichiarazioni Intrastat._
+
+
+- **country**
 
       Paese
 
 - **sale**
 
-     cessione 
+      cessione 
 
 - **purchase**
 
@@ -48,4 +51,4 @@
 
       importo, ammontare
 
-    Utilizzare importo_ in un contesto generico, _ammontare_ se i termini si riferiscono specificatamente alla compilazione delle dichiarazioni/elenchi Intrastat.
+    Utilizzare _importo_ in un contesto generico, _ammontare_ se i termini si riferiscono specificatamente alla compilazione delle dichiarazioni/elenchi Intrastat.
