@@ -89,14 +89,13 @@ QUALSIASI DANNO DIRETTO, INDIRETTO, CONNESSO, PARTICOLARE, ESEMPLARE O CONSEGUEN
 (INCLUDENTE, MA NON LIMITATO A, APPROVVIGIONAMENTI DI BENI O SERVIZI ALTERNATIVI; 
 PERDITA DI UTILITÀ, DATI O PROFITTI; INTERRUZIONE DI AFFARI) COMUNQUE CAUSATI E SU 
 QUALSIASI IPOTESI DI RESPONSABILITÀ, COME DA CONTRATTO, RESPONSABILITÀ OGGETTIVA, 
-O TORTO (COMPRESA NEGLIGENZA O ALTRO) DERIVANTE IN QUALSIASI MODO DALL'UTILIZZO DI 
-QUESTO SOFTWARE ANCHE SE AL CORRENTE DELLA POSSIBILITÀ DI TALE DANNO.
+O TORTO (COMPRESA NEGLIGENZA O ALTRO) DERIVANTE IN QUALSIASI MODO DALL'UTILIZZO 
+DI QUESTO SOFTWARE ANCHE SE AL CORRENTE DELLA POSSIBILITÀ DI TALE DANNO.
 
 
-Le opinioni e le conclusioni contenute nel software e nella documentazione 
-sono quelle dei loro autori originali e non devono essere interpretati come 
-rappresentativi delle politiche ufficiali, sia esplicite che implicite, di 
-Odoo S.A.
+Le opinioni e le conclusioni contenute nel software e nella documentazione sono 
+quelle dei loro autori e non devono essere interpretati come rappresentativi 
+delle politiche ufficiali, sia esplicite che implicite, di Odoo S.A.
 </pre>
 
 ***
