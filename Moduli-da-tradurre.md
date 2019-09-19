@@ -132,11 +132,11 @@ Il **+** a fianco del modulo di documentazione indica che le relative applicazio
 | Nome modulo                  |    10.0     | 11.0 | 12.0 | Note varie
 | ---------------------------- | ----------- | ---- | ---- | ---------- 
 | accounting                   |             |      |      | +
-| crm                          |             |      |      | + (12.0)          
+| crm                          |             |      |      | + (v.12.0)          
 | db_management                |             |      |      | +           
 | discuss                      |             |      |      |            
 | ecommerce                    |             |      |      |            
-| expense                      |             |      | N.D. | + (12.0)
+| expense                      |             |      | N.D. | + (v.12.0)
 | general                      |             |      |      | +           
 | getting_started              |             |      |      | +          
 | helpdesk                     |     N.D.    | EE   | EE   |  
