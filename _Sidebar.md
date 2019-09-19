@@ -13,6 +13,7 @@
     * [Magazzino / Logistica](https://github.com/OCA/l10n-italy/wiki/Glossario-magazzino)
     * [Intrastat](https://github.com/OCA/l10n-italy/wiki/Glossario-Intrastat)
     * [Risorse umane](https://github.com/OCA/l10n-italy/wiki/Glossario-risorse-umane)
+    * [CRM](https://github.com/OCA/l10n-italy/wiki/Glossario-CRM)
     * [Progetti](https://github.com/OCA/l10n-italy/wiki/Glossario-progetti)
 
   * Altro
