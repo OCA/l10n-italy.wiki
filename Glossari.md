@@ -50,7 +50,7 @@
 
   | Modulo principale | Moduli collegati               |
   | ----------------- | ------------------------------ |
-  | _crm_             |   crm\_\*_                     |
+  | _crm_             |   _crm\_\*_                    |
   
 
 ***
