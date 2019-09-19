@@ -20,4 +20,4 @@
 
       appuntamento
  
-    Termine volutamente generico, amplia l'applicabilità del CRM Odoo a casi d'uso più generali. 
+    Termine generico in modo da ampliare l'applicabilità del CRM Odoo a casi d'uso più generali. 
