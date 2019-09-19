@@ -14,7 +14,6 @@
     * [Intrastat](https://github.com/OCA/l10n-italy/wiki/Glossario-Intrastat)
     * [Risorse umane](https://github.com/OCA/l10n-italy/wiki/Glossario-risorse-umane)
     * [CRM/Progetto](https://github.com/OCA/l10n-italy/wiki/Glossario-CRM-Progetto)
-    * [Progetti](https://github.com/OCA/l10n-italy/wiki/Glossario-progetti)
 
   * Altro
 
