@@ -46,6 +46,15 @@
 
 ***
 
+* [CRM](https://github.com/OCA/l10n-italy/wiki/Glossario-crm)
+
+  | Modulo principale | Moduli collegati               |
+  | ----------------- | ------------------------------ |
+  | _crm_             |   crm\_\*_                     |
+  
+
+***
+
 * [Progetti](https://github.com/OCA/l10n-italy/wiki/Glossario-progetti)
 
   | Modulo principale | Moduli collegati               |
