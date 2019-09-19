@@ -76,13 +76,13 @@ La ridistribuzione e l'uso di formule binarie, con o senza modifiche, sono
 permesse purché siano rispettate le seguenti condizioni:
 
 1. Le ridistribuzioni di codice originale devono conservare la nota di copyright 
-sopra riportato, questa lista di condizioni e il seguente disconoscimento.
+sopra riportata, questo elenco di condizioni e il seguente disconoscimento.
 2. Le ridistribuzioni in formule binarie devono riprodurre la nota di copyright 
-sopra riportata, questa lista di condizioni e il seguente disconoscimento nella 
+sopra riportata, questo elenco di condizioni e il seguente disconoscimento nella 
 documentazione e/o altri materiali forniti con la distribuzione.
 
 QUESTO SOFTWARE È FORNITO DAL DETENTORE DI COPYRIGHT "COSÌ COM'È" E QUALSIASI 
-GARANZIA ESPRESSA O IMPLICITA, CHE INCLUDI, MA CHE NON SIA LIMITATA A, GARANZIE 
+GARANZIA ESPRESSA O IMPLICITA, CHE INCLUDA, MA CHE NON SIA LIMITATA A, GARANZIE 
 IMPLICITE DI COMMERCIABILITÀ E IDONEITÀ A SCOPO PARTICOLARE, VIENE DISCONOSCIUTA. 
 IN NESSUN CASO IL POSSESSORE DI COPYRIGHT SARÀ RITENUTO RESPONSABILE PER 
 QUALSIASI DANNO DIRETTO, INDIRETTO, CONNESSO, PARTICOLARE, ESEMPLARE O CONSEGUENTE 
