@@ -30,9 +30,10 @@ Collegamenti alle traduzioni correnti di Odoo:
 ## Team di traduzione su Transifex
 Ogni lingua è gestita da un team di traduzione dedicato. All'interno di ciascun team, i membri possono avere ruoli differenti.
 
-Traduttore: can submit translation suggestions (this is your role when you initially join a team)
-Revisore: can approve translation suggestions from Translators
-Coordinatore: can manage the members of the team and appoint Reviewers
+* Traduttore: can submit translation suggestions (this is your role when you initially join a team)
+* Revisore: can approve translation suggestions from Translators
+* Coordinatore: può gestire i membri di un team e nominare i revisori
+
 Translators submit translation suggestions for any language and need the validation of reviewers before their translations are used in Odoo.
 
 ## Come scoprire da dove proviene un termine presente in Odoo
@@ -59,6 +60,7 @@ Molto spesso, per una traduzione migliore, è utile conoscere il contesto nel qu
 * model:ir.**filters**,name:crm.filter_usa_lead: _il filtro di ricerca per i contatti CRM degli Stati Uniti_
 * **selection**:calendar.event,week_list:0 _uno dei possibili valori di un campo selezione del calendario_
 * **code**:addons/hr/hr.py:119: _un messaggio proveniente da codice python, in genere un messaggio di errore per l'utente. Il percorso `addons/hr/hr.py:119` indica il file del modulo hr e la riga 119 dove viene eseguito il codice._
+
 Spesso, in ogni caso, la soluzione migliore è controllare direttamente un'istanza Odoo. Probabilmente il modo più semplice è usare [Runbot](http://runbot.odoo.com/runbot), sistema nel quale è possibile provare differenti installazioni di Odoo con tutti i moduli installati.
 
 ## Frequenza di aggiornamento delle traduzioni nel software (o in GitHub)
