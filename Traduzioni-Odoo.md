@@ -72,27 +72,30 @@ Non è per nulla consigliato cambiare i termini sorgente nelle versioni stabili 
 Come accadeva in precedenza su Launchpad, le traduzioni Odoo vengono pubblicate sotto la licenza BSD semplificata. Contribuendo alle traduzioni del progetto Odoo, l'utente accetta la pubblicazione sotto tale licenza mantenendo il copyright originale delle traduzioni. Il testo della licenza è il seguente:
 
 <pre>
-La ridistribuzione e l'uso di formule binarie, con o senza modifiche, sono permesse purché siano rispettate le 
-seguenti condizioni:
+La ridistribuzione e l'uso di formule binarie, con o senza modifiche, sono 
+permesse purché siano rispettate le seguenti condizioni:
 
-1. Le ridistribuzioni di codice originale devono conservare la nota di copyright sopra riportato, questa lista 
-di condizioni e il seguente disconoscimento.
-2. Le ridistribuzioni in formule binarie devono riprodurre la nota di copyright sopra riportata, questa lista di 
-condizioni e il seguente disconoscimento nella documentazione e/o altri materiali forniti con la distribuzione.
+1. Le ridistribuzioni di codice originale devono conservare la nota di copyright 
+sopra riportato, questa lista di condizioni e il seguente disconoscimento.
+2. Le ridistribuzioni in formule binarie devono riprodurre la nota di copyright 
+sopra riportata, questa lista di condizioni e il seguente disconoscimento nella 
+documentazione e/o altri materiali forniti con la distribuzione.
 
-QUESTO SOFTWARE È FORNITO DAL DETENTORE DI COPYRIGHT "COSÌ COM'È" E QUALSIASI GARANZIA ESPRESSA O IMPLICITA, CHE 
-INCLUDI, MA CHE NON SIA LIMITATA A, GARANZIE IMPLICITE DI COMMERCIABILITÀ E IDONEITÀ A SCOPO PARTICOLARE, VIENE 
-DISCONOSCIUTA. IN NESSUN CASO IL POSSESSORE DI COPYRIGHT SARÀ RITENUTO RESPONSABILE PER QUALSIASI DANNO DIRETTO, 
-INDIRETTO, CONNESSO, PARTICOLARE, ESEMPLARE O CONSEGUENTE (INCLUDENTE, MA NON LIMITATO A, APPROVVIGIONAMENTI DI 
-BENI O SERVIZI ALTERNATIVI; PERDITA DI UTILITÀ, DATI O PROFITTI; INTERRUZIONE DI AFFARI) COMUNQUE CAUSATI E SU 
-QUALSIASI IPOTESI DI RESPONSABILITÀ, COME DA CONTRATTO, RESPONSABILITÀ OGGETTIVA, O TORTO (COMPRESA NEGLIGENZA O 
-ALTRO) DERIVANTE IN QUALSIASI MODO DALL'UTILIZZO DI QUESTO SOFTWARE ANCHE SE AL CORRENTE DELLA POSSIBILITÀ DI 
-TALE DANNO.
+QUESTO SOFTWARE È FORNITO DAL DETENTORE DI COPYRIGHT "COSÌ COM'È" E QUALSIASI 
+GARANZIA ESPRESSA O IMPLICITA, CHE INCLUDI, MA CHE NON SIA LIMITATA A, GARANZIE 
+IMPLICITE DI COMMERCIABILITÀ E IDONEITÀ A SCOPO PARTICOLARE, VIENE DISCONOSCIUTA. 
+IN NESSUN CASO IL POSSESSORE DI COPYRIGHT SARÀ RITENUTO RESPONSABILE PER QUALSIASI 
+DANNO DIRETTO, INDIRETTO, CONNESSO, PARTICOLARE, ESEMPLARE O CONSEGUENTE (INCLUDENTE, 
+MA NON LIMITATO A, APPROVVIGIONAMENTI DI BENI O SERVIZI ALTERNATIVI; PERDITA DI 
+UTILITÀ, DATI O PROFITTI; INTERRUZIONE DI AFFARI) COMUNQUE CAUSATI E SU QUALSIASI 
+IPOTESI DI RESPONSABILITÀ, COME DA CONTRATTO, RESPONSABILITÀ OGGETTIVA, O TORTO 
+(COMPRESA NEGLIGENZA O ALTRO) DERIVANTE IN QUALSIASI MODO DALL'UTILIZZO DI QUESTO 
+SOFTWARE ANCHE SE AL CORRENTE DELLA POSSIBILITÀ DI TALE DANNO.
 
 
-Le opinioni e le conclusioni contenute nel software e nella documentazione sono quelle dei loro autori originali 
-e non devono essere interpretati come rappresentativi delle politiche ufficiali, sia esplicite che implicite, di 
-Odoo S.A.
+Le opinioni e le conclusioni contenute nel software e nella documentazione sono quelle 
+dei loro autori originali e non devono essere interpretati come rappresentativi delle 
+politiche ufficiali, sia esplicite che implicite, di Odoo S.A.
 </pre>
 
 ***
