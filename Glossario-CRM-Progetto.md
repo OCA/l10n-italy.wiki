@@ -30,7 +30,7 @@
 
       lavoro
 
-    Non viene usato il più comune _attività_ perché va in conflitto con il termine sorgente **activity**, molto comune in Odoo. 
+    Non viene usato il più comune _attività_ perché va in conflitto con il termine **activity**, molto comune in Odoo. 
 
 - **rating**
 
