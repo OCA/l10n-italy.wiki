@@ -4,7 +4,7 @@
 
 - **pipeline**
 
-      flusso (di opportunità)
+      flusso
 
 - **stage**
 
