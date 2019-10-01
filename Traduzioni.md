@@ -23,6 +23,7 @@ Nelle tabelle sono indicati i moduli Odoo/OCA che ne fanno parte.
 Sono un punto di riferimento per mantenere uniformità all'interno nei moduli.  
 
 Per un glossario dei termini tipografici invece consultare la seguente pagina: http://tp.linux.it/glossario-tipografia.html
+
 Un altro glossario utile: http://wiki.ubuntu-it.org/GruppoTraduzione/Strumenti/Glossario
 
 
