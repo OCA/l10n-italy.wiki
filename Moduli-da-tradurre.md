@@ -132,7 +132,7 @@ Il **+** a fianco del modulo di documentazione indica che le relative applicazio
 | Nome modulo                  |    10.0     | 11.0 | 12.0 | Note varie
 | ---------------------------- | ----------- | ---- | ---- | ---------- 
 | accounting                   |             |      |      | +
-| crm                          |             |      |      | + (v.12.0)          
+| crm                          |             |      | Sara C. | + (v.12.0)          
 | db_management                |             |      |      | +           
 | discuss                      |             |      |      |            
 | ecommerce                    |             |      |      |            
