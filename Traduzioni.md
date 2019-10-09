@@ -16,7 +16,7 @@ https://www.odoo-italia.org/contribuire/traduzioni/partecipare
 
 ## Linee guida
 
-https://www.odoo-italia.org/documentazione/12.0/traduzioni.html
+https://www.odoo-italia.org/documentazione/traduzioni.html
 
 Nella pagina è presente un glossario generale con stringhe che si trovano nella maggior parte dei moduli Odoo e altri specifici suddivisi per aree di competenza (contabilità, magazzino ecc.).
 Nelle tabelle sono indicati i moduli Odoo/OCA che ne fanno parte.
