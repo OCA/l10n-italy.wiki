@@ -6,9 +6,7 @@ Per facilitare la tracciatura delle correzioni/migliorie sulle varie versioni, a
 
 ``` 
 [eventuale descrizione ulteriore al titolo]
- - [ ] v8: [riferimento alla PR con # seguito dal numero]
- - [ ] v10: [come sopra]
- - [ ] v11: [come sopra]
+ - [ ] v10: [riferimento alla PR con # seguito dal numero]
  - [ ] v12: [come sopra]
 ```
 
