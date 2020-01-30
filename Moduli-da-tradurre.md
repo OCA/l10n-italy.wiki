@@ -31,10 +31,6 @@ dove:
 | account_budget                |      |              |      N.D.    | *
 | account_check_printing        |      |              |              | *
 | account_test                  |      |              |              | *
-| account_voucher               |      |              |              | *
-| auth_ldap                     |      |              |              | *
-| auth_oauth                    |      |              |              | *
-| auth_signup                   |      |              |              | *
 | barcodes                      |      | Stefano C.   |              |
 | base_automation               | N.D. |              |              | *
 | base_gengo                    |      | Stefano C.   |              |
