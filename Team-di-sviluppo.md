@@ -17,7 +17,7 @@ La issue può essere chiusa quando:
 * vengono portate a termine le PR delle versioni pari supportate
 * non sono presenti PR aperte per le versioni dispari
 
-Contestualmente alla chiusura, per tenere traccia del problema o della funzionalità per le versioni ancora scoperte, aggiungere le label `needs fixing` e quella con il numero di versione (es. `11.0`).
+Contestualmente alla chiusura, per tenere traccia del problema o della funzionalità per le versioni ancora scoperte, aggiungere le label `needs fixing` e quella con il relativo numero di versione (es. `11.0`).
 
 
 
