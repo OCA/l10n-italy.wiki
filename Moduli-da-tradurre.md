@@ -47,6 +47,7 @@ dove:
 | hr_attendance                 |      |              |              | *
 | hr_contract                   |      |              |              | *
 | hr_expense                    |      |              | Sergio Z.    |
+| im_livechat                   |      |              | Sergio Z.    | 
 | link_tracker                  |      |              | Sergio Z.    |
 | membership                    |      | Stefano C.   |              |
 | mrp_byproduct                 |      |              |              | *
@@ -87,7 +88,7 @@ dove:
 | website_gengo                 |      |  Stefano C.  |              |
 | website_hr_recruitment        |      |  Stefano C.  |              |
 | website_links                 |      |  Stefano C.  |              |
-| website_livechat              |      |              |              | *
+| website_livechat              |      |              | Sergio Z.    | *
 | website_mail                  |      |              | Sergio Z.    | 
 | website_mail_channel          |      |              | Sergio Z.    |
 | website_mass_mailing          |      |              | Sergio Z.    |
