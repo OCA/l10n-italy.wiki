@@ -9,7 +9,6 @@ Il modello da usare per la issue è il seguente:
 ``` 
 [eventuale descrizione ulteriore al titolo]
  - [ ] v12: [riferimento alla PR con # seguito dal numero]
- - [ ] v13: [come sopra]
  - [ ] v14: [come sopra]
 ```
 
