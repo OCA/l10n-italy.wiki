@@ -8,8 +8,8 @@ Il modello da usare per la issue è il seguente:
 
 ``` 
 [eventuale descrizione ulteriore al titolo]
- - [ ] v12: [riferimento alla PR con # seguito dal numero]
- - [ ] v14: [come sopra]
+ - [ ] v14: [riferimento alla PR con # seguito dal numero]
+ - [ ] v16: [come sopra]
 ```
 
 Per agevolarne la ricerca, questo tipo di issue devono essere marcate con la label `tracking`. 
@@ -30,7 +30,7 @@ La issue può essere chiusa quando:
 * vengono portate a termine le PR delle versioni pari supportate
 * non sono presenti PR aperte per le versioni dispari
 
-Contestualmente alla chiusura, per tenere traccia del problema o della funzionalità per le versioni ancora scoperte, aggiungere le label `needs fixing` e quella con il relativo numero di versione (es. `13.0`).
+Contestualmente alla chiusura, per tenere traccia del problema o della funzionalità per le versioni ancora scoperte, aggiungere le label `needs fixing` e quella con il relativo numero di versione (es. `15.0`).
 
 
 
