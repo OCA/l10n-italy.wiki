@@ -14,3 +14,5 @@
 * Team di sviluppo
 
   * [Team OCA Italia](https://github.com/OCA/l10n-italy/wiki/Team-di-sviluppo)  
+
+* [Migrazione con rinomina modulo, compatibile con OpenUpgrade e Odoo SA](https://github.com/OCA/l10n-italy/wiki/Migrazione-con-rinomina-modulo,-compatibile-con-OpenUpgrade-e-Odoo-SA)
