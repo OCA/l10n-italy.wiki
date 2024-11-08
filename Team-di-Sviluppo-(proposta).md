@@ -13,7 +13,7 @@ Se la PR va a correggere un problema e/o implementa una miglioria, ed è opportu
 
 Se la PR potenzialmente riguarda altre versioni di Odoo supportate da OCA/l10n-italy (al momento 14.0 e 16.0), è bene segnalarla con un commento nella issue di sincronizzazione https://github.com/OCA/l10n-italy/issues/4391, oltre a creare una task list nell'eventuale issue collegata, come indicato più sotto.
 
-È possibile che l'autore della PR non abbia ha disposizione o non sia interessato ad altre versioni. In tal caso, chiunque rilevi che la PR possa interessare altre versioni può fare la segnalazione, eventualmente indicando l'intenzione di migrare la PR (un po' come funziona per la issue di migrazione dei moduli da una versione all'altra).
+È possibile che l'autore della PR non abbia a disposizione o non sia interessato ad altre versioni. In tal caso, chiunque rilevi che la PR possa interessare altre versioni può fare la segnalazione, eventualmente indicando l'intenzione di migrare la PR (un po' come funziona per la issue di migrazione dei moduli da una versione all'altra).
 
 ### Apertura issue
 
