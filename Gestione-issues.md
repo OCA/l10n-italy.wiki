@@ -12,12 +12,12 @@ Il PSC OCA Italia è interessato a tenere allineate le versioni supportate (vedi
 
 ## Proposta di gestione tramite issues dedicate
 
-Ogni problematica ha una issue, detta _issue di tracciamento_, la issue server per:
-* evidenziare che la problematica è ancora aperta per una versione supportata, anche dopo essere stata risolta per una versione;
-* discussioni di carattere puramente funzionale riguardanti la problematica;
+Ogni problematica ha una sua issue, detta _issue di tracciamento_, che serve per:
+* evidenziare che la problematica è ancora aperta per una versione supportata, anche dopo essere stata risolta per un'altra versione;
+* discussioni di carattere puramente funzionale riguardanti;
 * organizzazione delle PR esistenti (anche più di una per versione) che risolvono la problematica;
 
-Per prioritizzare queste issues e le loro soluzioni, usare le etichette (https://github.com/OCA/l10n-italy/labels/is%20porting e https://github.com/OCA/l10n-italy/labels/needs%20porting).
+Per identificare e prioritizzare queste issues e le loro soluzioni, usare le etichette (https://github.com/OCA/l10n-italy/labels/is%20porting e https://github.com/OCA/l10n-italy/labels/needs%20porting).
 
 L'etichetta https://github.com/OCA/l10n-italy/labels/is%20porting serve a prioritizzare le PR che hanno una correzione già mergiata in un'altra versione: serve prioritizzarle perché ci interessa mantenere le versioni allineate.
 
@@ -28,7 +28,7 @@ Con queste etichette sarà possibile capire cosa c'è da portare e cosa è stato
 - Issues risolte per una versione, da portare a `14.0`: https://github.com/OCA/l10n-italy/issues?q=is%3Aopen+label%3A%22needs+porting%22+label%3A14.0.
 
 ### Come usare le nuove etichette
-Supponendo che esista la _issue di tracciamento_, quando la PR per `14.0` viene mergiata nella issue c'è da:
+Quando la PR per `14.0` viene mergiata, nella _issue di tracciamento_ c'è da:
 
 - rimuovere https://github.com/OCA/l10n-italy/labels/14.0
 - aggiungere https://github.com/OCA/l10n-italy/labels/needs%20porting e https://github.com/OCA/l10n-italy/labels/no%20stale
