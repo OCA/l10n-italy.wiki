@@ -14,7 +14,7 @@ Il PSC OCA Italia è interessato a tenere allineate le versioni supportate (vedi
 
 Ogni problematica ha una sua issue, detta _issue di tracciamento_, che serve per:
 * evidenziare che la problematica è ancora aperta per una versione supportata, anche dopo essere stata risolta per un'altra versione;
-* discussioni di carattere puramente funzionale riguardanti;
+* discussioni di carattere puramente funzionale;
 * organizzazione delle PR esistenti (anche più di una per versione) che risolvono la problematica;
 
 Per identificare e prioritizzare queste issues e le loro soluzioni, usare le etichette (https://github.com/OCA/l10n-italy/labels/is%20porting e https://github.com/OCA/l10n-italy/labels/needs%20porting).
