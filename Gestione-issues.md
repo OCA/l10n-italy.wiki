@@ -1,10 +1,19 @@
 # Triage
 
 Il triage serve a classificare le issue più impattanti:
-* se è urgente avrà l'etichetta https://github.com/OCA/l10n-italy/labels/hotfix e https://github.com/OCA/l10n-italy/labels/no%20stale
+* se è urgente avrà l'etichetta https://github.com/OCA/l10n-italy/labels/hotfix.  
+Impostare anche https://github.com/OCA/l10n-italy/labels/no%20stale per evitare che diventi https://github.com/OCA/l10n-italy/labels/stale, (vedi [Stale](#Stale))
 * altrimenti avrà l'etichetta https://github.com/OCA/l10n-italy/labels/triaged
 
 Le issue di cui va fatto triage sono quindi tutte quelle che non hanno nessuna di queste etichette, e si possono recuperare con il link https://github.com/OCA/l10n-italy/issues?q=is%3Aissue+is%3Aopen+-label%3Atriaged+-label%3Ahotfix.
+
+# Stale
+
+L'azione periodica https://github.com/OCA/l10n-italy/actions/workflows/stale.yml imposta l'etichetta https://github.com/OCA/l10n-italy/labels/stale quando le issues/PRs rimangono inattive per diverso tempo.
+
+Per evitarlo, impostare l'etichetta https://github.com/OCA/l10n-italy/labels/no%20stale.
+
+Impostiamo questa etichetta sulle issues urgenti (vedi [Triage](#Triage)) e sulle issues che servono a tenere allineate le versioni.
 
 # Allineamento versioni
 
@@ -31,6 +40,7 @@ Con queste etichette sarà possibile capire cosa c'è da portare e cosa è stato
 Quando la PR per `14.0` viene mergiata, nella _issue di tracciamento_ c'è da:
 
 - rimuovere https://github.com/OCA/l10n-italy/labels/14.0
-- aggiungere https://github.com/OCA/l10n-italy/labels/needs%20porting e https://github.com/OCA/l10n-italy/labels/no%20stale
+- aggiungere https://github.com/OCA/l10n-italy/labels/needs%20porting.  
+  Impostare anche https://github.com/OCA/l10n-italy/labels/no%20stale per evitare che diventi https://github.com/OCA/l10n-italy/labels/stale, (vedi [Stale](#Stale))
 
 Quando verrà aperta la PR per `16.0` (o se esiste già), deve avere https://github.com/OCA/l10n-italy/labels/is%20porting.
