@@ -41,7 +41,7 @@ Con queste etichette sarà possibile capire cosa c'è da portare e cosa è stato
 ### Come usare le nuove etichette
 Quando la PR per `14.0` viene mergiata, nella _issue di tracciamento_ c'è da:
 
-- rimuovere https://github.com/OCA/l10n-italy/labels/14.0
+- rimuovere [14.0](https://github.com/OCA/l10n-italy/labels/14.0)
 - aggiungere:
   - [needs porting](https://github.com/OCA/l10n-italy/labels/needs%20porting);  
   - [no stale](https://github.com/OCA/l10n-italy/labels/no%20stale) per evitare che diventi [stale](https://github.com/OCA/l10n-italy/labels/stale), (vedi [Stale](#Stale));
