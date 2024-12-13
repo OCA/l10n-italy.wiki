@@ -1,8 +1,8 @@
 # Triage
 
 Il triage serve a classificare le issue più impattanti:
-* se è urgente avrà l'etichetta https://github.com/OCA/l10n-italy/labels/hotfix.  
-Impostare anche https://github.com/OCA/l10n-italy/labels/no%20stale per evitare che diventi https://github.com/OCA/l10n-italy/labels/stale, (vedi [Stale](#Stale))
+* se è urgente avrà l'etichetta https://github.com/OCA/l10n-italy/labels/hotfix;  
+impostare anche https://github.com/OCA/l10n-italy/labels/no%20stale per evitare che diventi https://github.com/OCA/l10n-italy/labels/stale, (vedi [Stale](#Stale))
 * altrimenti avrà l'etichetta https://github.com/OCA/l10n-italy/labels/triaged
 
 Le issue di cui va fatto triage sono quindi tutte quelle che non hanno nessuna di queste etichette, e si possono recuperare con il link https://github.com/OCA/l10n-italy/issues?q=is%3Aissue+is%3Aopen+-label%3Atriaged+-label%3Ahotfix.
@@ -26,7 +26,9 @@ Ogni problematica ha una sua issue, detta _issue di tracciamento_, che serve per
 * discussioni di carattere puramente funzionale;
 * organizzazione delle PR esistenti (anche più di una per versione) che risolvono la problematica;
 
-Per identificare e prioritizzare queste issues e le loro soluzioni, usare le etichette (https://github.com/OCA/l10n-italy/labels/is%20porting e https://github.com/OCA/l10n-italy/labels/needs%20porting).
+Per identificare e prioritizzare queste issues e le loro soluzioni, usare le etichette https://github.com/OCA/l10n-italy/labels/is%20porting e https://github.com/OCA/l10n-italy/labels/needs%20porting.
+
+Visto che è l'allineamento delle versioni è una priorità, insieme all'etichetta https://github.com/OCA/l10n-italy/labels/needs%20porting aggiungiamo anche https://github.com/OCA/l10n-italy/labels/hotfix (vedi [Triage](#Triage)).
 
 L'etichetta https://github.com/OCA/l10n-italy/labels/is%20porting serve a prioritizzare le PR che hanno una correzione già mergiata in un'altra versione: serve prioritizzarle perché ci interessa mantenere le versioni allineate.
 
@@ -40,7 +42,9 @@ Con queste etichette sarà possibile capire cosa c'è da portare e cosa è stato
 Quando la PR per `14.0` viene mergiata, nella _issue di tracciamento_ c'è da:
 
 - rimuovere https://github.com/OCA/l10n-italy/labels/14.0
-- aggiungere https://github.com/OCA/l10n-italy/labels/needs%20porting.  
-  Impostare anche https://github.com/OCA/l10n-italy/labels/no%20stale per evitare che diventi https://github.com/OCA/l10n-italy/labels/stale, (vedi [Stale](#Stale))
+- aggiungere:
+  - https://github.com/OCA/l10n-italy/labels/needs%20porting;  
+  - https://github.com/OCA/l10n-italy/labels/no%20stale per evitare che diventi https://github.com/OCA/l10n-italy/labels/stale, (vedi [Stale](#Stale));  
+  - https://github.com/OCA/l10n-italy/labels/hotfix per dare priorità (vedi [Triage](#Triage)).
 
 Quando verrà aperta la PR per `16.0` (o se esiste già), deve avere https://github.com/OCA/l10n-italy/labels/is%20porting.
