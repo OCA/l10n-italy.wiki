@@ -26,11 +26,11 @@ Ogni problematica ha una sua issue, detta _issue di tracciamento_, che serve per
 * discussioni di carattere puramente funzionale;
 * organizzazione delle PR esistenti (anche più di una per versione) che risolvono la problematica;
 
-Per identificare e prioritizzare queste issues e le loro soluzioni, usare le etichette [is porting](https://github.com/OCA/l10n-italy/labels/is%20porting) e [needs porting](https://github.com/OCA/l10n-italy/labels/needs%20porting).
+Per identificare e prioritizzare queste issues e le loro soluzioni, usare le etichette [needs porting](https://github.com/OCA/l10n-italy/labels/needs%20porting) e [is porting](https://github.com/OCA/l10n-italy/labels/is%20porting).
 
-Visto che è l'allineamento delle versioni è una priorità, insieme all'etichetta [needs porting](https://github.com/OCA/l10n-italy/labels/needs%20porting) aggiungiamo anche [hotfix](https://github.com/OCA/l10n-italy/labels/hotfix) (vedi [Triage](#Triage)).
+Visto che è l'allineamento delle versioni è una priorità, nelle issues insieme all'etichetta [needs porting](https://github.com/OCA/l10n-italy/labels/needs%20porting) aggiungiamo anche [hotfix](https://github.com/OCA/l10n-italy/labels/hotfix) (vedi [Triage](#Triage)).
 
-L'etichetta [is porting](https://github.com/OCA/l10n-italy/labels/is%20porting) serve a prioritizzare le PR che hanno una correzione già mergiata in un'altra versione: serve prioritizzarle perché ci interessa mantenere le versioni allineate.
+Nelle PR l'etichetta [is porting](https://github.com/OCA/l10n-italy/labels/is%20porting) serve a prioritizzare le PR che hanno una correzione già mergiata in un'altra versione: serve prioritizzarle perché ci interessa mantenere le versioni allineate.
 
 Con queste etichette sarà possibile capire cosa c'è da portare e cosa è stato portato, ad esempio:
 - PRs sulla `16.0` che sono porting da un'altra versione: https://github.com/OCA/l10n-italy/pulls?q=is%3Apr+is%3Aopen+base%3A16.0+label%3A%22is+porting%22.
