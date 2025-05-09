@@ -5,6 +5,13 @@ Il triage serve a classificare le issue più impattanti:
 impostare anche [no stale](https://github.com/OCA/l10n-italy/labels/no%20stale) per evitare che diventi [stale](https://github.com/OCA/l10n-italy/labels/stale), (vedi [Stale](#Stale))
 * altrimenti avrà l'etichetta [triaged](https://github.com/OCA/l10n-italy/labels/triaged)
 
+## Definizione di urgente
+
+ - Se è relativa a test automatici rossi, è urgente
+ - Se è relativa a importi monetari sbagliati, è urgente
+ - Se è stata rilasciata per l'altra versione supportata, è urgente
+ - Se c'è un workaround, non è urgente
+
 Le issue di cui va fatto triage sono quindi tutte quelle che non hanno nessuna di queste etichette, e si possono recuperare con il link https://github.com/OCA/l10n-italy/issues?q=is%3Aissue+is%3Aopen+-label%3Atriaged+-label%3Ahotfix.
 
 # Stale
