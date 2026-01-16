@@ -1,9 +1,11 @@
 ## Linee guida gestione versioni
 
 > [!IMPORTANT]
-> Dato che la frequenza annuale dei rilasci di Odoo implica un notevole sforzo tecnico di porting dei moduli della localizzazione, il PSC OCA Italia ha deciso di supportare solo le ultime due versioni pari.
+> ~~Dato che la frequenza annuale dei rilasci di Odoo implica un notevole sforzo tecnico di porting dei moduli della localizzazione, il PSC OCA Italia ha deciso di supportare solo le ultime due versioni pari.~~
 >
-> Questo implica che le PR su versioni con minore priorità potranno essere fatte ma riceveranno meno amore.
+> ~~Questo implica che le PR su versioni con minore priorità potranno essere fatte ma riceveranno meno amore.~~
+>
+> Dalla 19 vengono supportate anche le dispari
 
 ### Apertura issue
 
